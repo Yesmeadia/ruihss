@@ -1,0 +1,41 @@
+- generic:
+  - generic [active]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - navigation [ref=f1e6]:
+          - button [disabled] [ref=f1e7]:
+            - img "previous" [ref=f1e8]
+          - generic [ref=f1e10]:
+            - generic [ref=f1e11]: 1/
+            - generic [ref=f1e12]: "1"
+          - button [disabled] [ref=f1e13]:
+            - img "next" [ref=f1e14]
+        - generic [ref=f1e17]:
+          - generic "Latest available version is detected (16.4.6)." [ref=f1e20]: Next.js 16.4.6
+          - generic [ref=f1e21]: Turbopack
+      - dialog "Build Error" [ref=f1e23]:
+        - generic [ref=f1e26]:
+          - generic [ref=f1e28]:
+            - generic [ref=f1e29]:
+              - generic [ref=f1e30]: Build Error
+              - generic [ref=f1e32]:
+                - button "Copy Error Info" [ref=f1e33] [cursor=pointer]
+                - button "No related documentation found" [disabled] [ref=f1e36]
+                - button "Attach Node.js inspector" [ref=f1e39] [cursor=pointer]
+            - generic [ref=f1e48]: Error evaluating Node.js code
+          - generic [ref=f1e51]:
+            - generic [ref=f1e53]:
+              - generic [ref=f1e57]: ./src/components/about/AboutHero/AboutHero.scss
+              - button "Open in editor" [ref=f1e58] [cursor=pointer]
+            - generic [ref=f1e63]:
+              - text: Error
+              - generic [ref=f1e64]: ": Error evaluating Node.js code"
+              - generic [ref=f1e65]: "Error: Undefined variable. ╷ 8 │ background-color: $primary; │ ^^^^^^^^ ╵ src\\components\\about\\AboutHero\\AboutHero.scss 8:21 root stylesheet (from E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\\node_modules\\next\\dist\\build\\webpack\\loaders\\resolve-url-loader\\index.js, E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\\node_modules\\next\\dist\\compiled\\sass-loader\\cjs.js) Caused by: Error: Undefined variable. ╷ 8 │ background-color: $primary; │ ^^^^^^^^ ╵ src\\components\\about\\AboutHero\\AboutHero.scss 8:21 root stylesheet [at Object.wrapException (E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\sass@1.108.2\\node_modules\\sass\\sass.dart.js:2353:47)] [at E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\sass@1.108.2\\node_modules\\sass\\sass.dart.js:94532:23] [at _wrapJsFunctionForAsync_closure.$protected (E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\sass@1.108.2\\node_modules\\sass\\sass.dart.js:5024:15)] [at _wrapJsFunctionForAsync_closure.call$2 (E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\sass@1.108.2\\node_modules\\sass\\sass.dart.js:39627:12)] [at Object._asyncStartSync (E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\sass@1.108.2\\node_modules\\sass\\sass.dart.js:4988:20)] [at _EvaluateVisitor2.visitVariableExpression$body$_EvaluateVisitor0 (E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\sass@1.108.2\\node_modules\\sass\\sass.dart.js:94538:16)] [at _EvaluateVisitor2.visitVariableExpression$1 (E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\sass@1.108.2\\node_modules\\sass\\sass.dart.js:94512:19)] [at VariableExpression0.accept$1$1 (E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\sass@1.108.2\\node_modules\\sass\\sass.dart.js:134616:22)] [at VariableExpression0.accept$1 (E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\sass@1.108.2\\node_modules\\sass\\sass.dart.js:134619:19)] [at E:\\YES INDIA\\ruihss\\web\\node_modules\\.pnpm\\sass@1.108.2\\node_modules\\sass\\sass.dart.js:92547:41]"
+    - generic [ref=f1e70] [cursor=pointer]:
+      - button "Open Next.js Dev Tools" [ref=f1e71]
+      - button "Open issues overlay" [ref=f1e76]:
+        - generic [ref=f1e77]:
+          - generic [aria-hidden] [ref=f1e78]: "0"
+          - generic [ref=f1e79]: "1"
+        - generic [ref=f1e80]: Issue
+  - alert [ref=f1e81]

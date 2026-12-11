@@ -1,0 +1,376 @@
+- generic [active] [ref=f3e1]:
+  - link "Skip to main content" [ref=f3e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - link "RAZA UL ULOOM ISLAMIA HIGHER SECONDARY SCHOOL — Home" [ref=f3e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e7]:
+          - generic [ref=f3e8]: RAZA UL ULOOM ISLAMIA
+          - heading "HIGHER SECONDARY SCHOOL" [level=2] [ref=f3e9]
+      - navigation "Primary Navigation" [ref=f3e10]:
+        - list [ref=f3e11]:
+          - listitem [ref=f3e12]:
+            - link "Home" [ref=f3e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f3e14]:
+            - link "About" [ref=f3e15] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f3e16]:
+            - link "Campus" [ref=f3e17] [cursor=pointer]:
+              - /url: /campus
+          - listitem [ref=f3e18]:
+            - link "Alumni" [ref=f3e19] [cursor=pointer]:
+              - /url: /alumni
+          - listitem [ref=f3e20]:
+            - link "News" [ref=f3e21] [cursor=pointer]:
+              - /url: /news
+          - listitem [ref=f3e22]:
+            - link "Contact" [ref=f3e23] [cursor=pointer]:
+              - /url: /contact
+      - link "Admission Enquiry" [ref=f3e25] [cursor=pointer]:
+        - /url: /contact#contact-form
+  - main [ref=f3e27]:
+    - generic [ref=f3e28]:
+      - region "Introduction" [ref=f3e29]:
+        - generic [ref=f3e34]:
+          - heading "Education Rooted in Values. Excellence Beyond Boundaries." [level=1] [ref=f3e35]
+          - paragraph [ref=f3e39]: An enduring seat of learning in Poonch, Jammu & Kashmir—nurturing intellectual rigor, Islamic ethical character and purposeful leadership for generations of young scholars.
+          - generic [ref=f3e40]:
+            - link "Explore Our School" [ref=f3e41] [cursor=pointer]:
+              - /url: /about
+            - link "Discover Our Campus" [ref=f3e45] [cursor=pointer]:
+              - /url: /campus
+      - region "Latest School Updates" [ref=f3e47]:
+        - generic [ref=f3e48]:
+          - generic [ref=f3e49]: Latest Updates
+          - generic [ref=f3e52]:
+            - link "2026-02-15 Admissions Enquiry Open for the Upcoming Academic Session Parents and guardians seeking value-rooted, disciplined higher secondary education in Poonch may submit an enquiry through our Admissions Office." [ref=f3e53] [cursor=pointer]:
+              - /url: /news/new-academic-session-admissions-enquiry-open
+              - generic [ref=f3e54]: 2026-02-15
+              - generic [ref=f3e55]:
+                - strong [ref=f3e56]: Admissions Enquiry Open for the Upcoming Academic Session
+                - generic [ref=f3e57]: Parents and guardians seeking value-rooted, disciplined higher secondary education in Poonch may submit an enquiry through our Admissions Office.
+            - link "2026-01-28 Annual Science & Inquiry Exhibition Highlights Student Innovation Higher secondary students presented working models spanning environmental conservation, physics demonstrations and applied biology." [ref=f3e58] [cursor=pointer]:
+              - /url: /news/annual-science-inquiry-exhibition-campus-showcase
+              - generic [ref=f3e59]: 2026-01-28
+              - generic [ref=f3e60]:
+                - strong [ref=f3e61]: Annual Science & Inquiry Exhibition Highlights Student Innovation
+                - generic [ref=f3e62]: Higher secondary students presented working models spanning environmental conservation, physics demonstrations and applied biology.
+            - 'link "2026-01-14 Reflections on Discipline & Gratitude: Institutional Assembly Series Weekly thematic assemblies bring students and educators together to reflect on Islamic ethics, literary appreciation and civic duty." [ref=f3e63] [cursor=pointer]':
+              - /url: /news/institutional-morning-assembly-character-series
+              - generic [ref=f3e64]: 2026-01-14
+              - generic [ref=f3e65]:
+                - strong [ref=f3e66]: "Reflections on Discipline & Gratitude: Institutional Assembly Series"
+                - generic [ref=f3e67]: Weekly thematic assemblies bring students and educators together to reflect on Islamic ethics, literary appreciation and civic duty.
+            - link "2026-01-05 Practical Laboratory Orientation & Examination Readiness Guidelines Senior secondary students completed structured laboratory orientation sessions ahead of upcoming practical assessments." [ref=f3e68] [cursor=pointer]:
+              - /url: /news/higher-secondary-practical-laboratory-orientation
+              - generic [ref=f3e69]: 2026-01-05
+              - generic [ref=f3e70]:
+                - strong [ref=f3e71]: Practical Laboratory Orientation & Examination Readiness Guidelines
+                - generic [ref=f3e72]: Senior secondary students completed structured laboratory orientation sessions ahead of upcoming practical assessments.
+            - link "2026-02-15 Admissions Enquiry Open for the Upcoming Academic Session Parents and guardians seeking value-rooted, disciplined higher secondary education in Poonch may submit an enquiry through our Admissions Office." [ref=f3e73] [cursor=pointer]:
+              - /url: /news/new-academic-session-admissions-enquiry-open
+              - generic [ref=f3e74]: 2026-02-15
+              - generic [ref=f3e75]:
+                - strong [ref=f3e76]: Admissions Enquiry Open for the Upcoming Academic Session
+                - generic [ref=f3e77]: Parents and guardians seeking value-rooted, disciplined higher secondary education in Poonch may submit an enquiry through our Admissions Office.
+            - link "2026-01-28 Annual Science & Inquiry Exhibition Highlights Student Innovation Higher secondary students presented working models spanning environmental conservation, physics demonstrations and applied biology." [ref=f3e78] [cursor=pointer]:
+              - /url: /news/annual-science-inquiry-exhibition-campus-showcase
+              - generic [ref=f3e79]: 2026-01-28
+              - generic [ref=f3e80]:
+                - strong [ref=f3e81]: Annual Science & Inquiry Exhibition Highlights Student Innovation
+                - generic [ref=f3e82]: Higher secondary students presented working models spanning environmental conservation, physics demonstrations and applied biology.
+            - 'link "2026-01-14 Reflections on Discipline & Gratitude: Institutional Assembly Series Weekly thematic assemblies bring students and educators together to reflect on Islamic ethics, literary appreciation and civic duty." [ref=f3e83] [cursor=pointer]':
+              - /url: /news/institutional-morning-assembly-character-series
+              - generic [ref=f3e84]: 2026-01-14
+              - generic [ref=f3e85]:
+                - strong [ref=f3e86]: "Reflections on Discipline & Gratitude: Institutional Assembly Series"
+                - generic [ref=f3e87]: Weekly thematic assemblies bring students and educators together to reflect on Islamic ethics, literary appreciation and civic duty.
+            - link "2026-01-05 Practical Laboratory Orientation & Examination Readiness Guidelines Senior secondary students completed structured laboratory orientation sessions ahead of upcoming practical assessments." [ref=f3e88] [cursor=pointer]:
+              - /url: /news/higher-secondary-practical-laboratory-orientation
+              - generic [ref=f3e89]: 2026-01-05
+              - generic [ref=f3e90]:
+                - strong [ref=f3e91]: Practical Laboratory Orientation & Examination Readiness Guidelines
+                - generic [ref=f3e92]: Senior secondary students completed structured laboratory orientation sessions ahead of upcoming practical assessments.
+      - generic [ref=f3e95]:
+        - generic [ref=f3e96]:
+          - generic [ref=f3e103]:
+            - paragraph [ref=f3e104]: ~2,400
+            - paragraph [ref=f3e105]: Students
+          - generic [ref=f3e114]:
+            - paragraph [ref=f3e115]: "182"
+            - paragraph [ref=f3e116]: Teaching Staff
+          - generic [ref=f3e124]:
+            - paragraph [ref=f3e125]: "4"
+            - paragraph [ref=f3e126]: Campuses
+          - generic [ref=f3e133]:
+            - paragraph [ref=f3e134]: ~85 Yrs
+            - paragraph [ref=f3e135]: Legacy of Excellence
+        - generic [ref=f3e136]:
+          - generic [ref=f3e137]:
+            - heading "Vision" [level=2] [ref=f3e138]
+            - paragraph [ref=f3e139]: A learning community that nurtures capable, compassionate and responsible citizens. Rooted in legacy, guided by values, and committed to shaping the future—building generations who serve their families and society with integrity.
+          - generic [ref=f3e141]:
+            - heading "Mission" [level=2] [ref=f3e142]
+            - paragraph [ref=f3e143]: To give quality education grounded in moral values, and to help every child learn with confidence. As the monument of A’la Hazrath (R.A) under YES India Foundation, we blend JKBOSE academic rigor up to Class 12 with moral upbringing, discipline, and holistic growth across four campuses in Poonch.
+          - link "Read Our Institutional Heritage →" [ref=f3e145] [cursor=pointer]:
+            - /url: /about
+      - region "Institutional Recognition and Credentials" [ref=f3e146]:
+        - generic [ref=f3e148]:
+          - generic [ref=f3e155]:
+            - paragraph [ref=f3e156]: "01110902404"
+            - heading "UDISE Code" [level=3] [ref=f3e157]
+            - paragraph [ref=f3e158]: Recognized institutional registry in Poonch, J&K.
+          - generic [ref=f3e165]:
+            - paragraph [ref=f3e166]: JKBOSE
+            - heading "Higher Secondary Board" [level=3] [ref=f3e167]
+            - paragraph [ref=f3e168]: Structured Arts & Science streams up to Class 12.
+          - generic [ref=f3e177]:
+            - paragraph [ref=f3e178]: 10,000+
+            - heading "Global Alumni Network" [level=3] [ref=f3e179]
+            - paragraph [ref=f3e180]: Serving in civil services, defence, policing & academia.
+          - generic [ref=f3e186]:
+            - paragraph [ref=f3e187]: YES India
+            - heading "Foundation Network" [level=3] [ref=f3e188]
+            - paragraph [ref=f3e189]: Monument of A’la Hazrath (R.A) under YES India Foundation.
+      - region "Managing Director's Message" [ref=f3e190]:
+        - generic [ref=f3e193]:
+          - generic [ref=f3e194]:
+            - img "YES India Foundation & RUIHSS Crest" [ref=f3e196]
+            - paragraph [ref=f3e197]: Shoukath Naeemi Al Bukhari
+            - paragraph [ref=f3e198]: Managing Director, YES India Foundation
+            - link "Visit YES India Foundation →" [ref=f3e199] [cursor=pointer]:
+              - /url: https://web.yesindiafoundation.com/
+          - generic [ref=f3e200]:
+            - heading "Managing Director's Message" [level=2] [ref=f3e201]
+            - generic [ref=f3e202]:
+              - paragraph [ref=f3e203]: Mere education is not the solution for contemporary India, nor for the recent world. It solves problems, but only when it is alloyed with human values. Therefore, value-based education is the best development any country can fearlessly invest in. It is also the best service anyone can find everlasting satisfaction in.
+              - paragraph [ref=f3e204]: Still, villages of our proud India miss it. This is because India is beyond calculations. YES India Foundation stands for value-based education, to bring up the best leaders of the next generation.
+              - paragraph [ref=f3e205]: Inviting you too to join us.
+          - generic [aria-hidden]: ”
+      - region "Message from the Principal" [ref=f3e206]:
+        - generic [ref=f3e209]:
+          - generic [ref=f3e210]:
+            - img "Nisar Palamadathil — Principal, Raza Ul Uloom Islamia Higher Secondary School, Poonch" [ref=f3e212]
+            - paragraph [ref=f3e213]: Nisar Palamadathil
+            - paragraph [ref=f3e214]: Principal · RUIHSS Poonch
+          - generic [ref=f3e215]:
+            - heading "Message from the Principal" [level=2] [ref=f3e216]
+            - generic [ref=f3e217]:
+              - paragraph [ref=f3e218]: Raza Ul Uloom Islamia Higher Secondary School, Poonch, stands committed to nurturing academic excellence, moral values, discipline, creativity and holistic development in every student. With a proud legacy of education and service, we strive to empower our students to become responsible citizens and future leaders.
+              - paragraph [ref=f3e219]: We believe that education is not merely about achievements, but also about character, compassion and lifelong learning. Together with our dedicated staff and supportive parents, we continue to move forward towards a brighter future.
+      - region "Academic Wings & Programs" [ref=f3e220]:
+        - generic [ref=f3e221]:
+          - generic [ref=f3e222]:
+            - generic [ref=f3e223]:
+              - heading "Academic Wings & Programs" [level=2] [ref=f3e224]
+              - paragraph [ref=f3e225]: Studies up to Class 12 under JKBOSE with focused Arts & Science streams, regular assessment, and holistic student growth.
+              - link "Academic Enquiry" [ref=f3e226] [cursor=pointer]:
+                - /url: /contact#contact-form
+            - tablist "Academic Stages" [ref=f3e230]:
+              - tab "01 Classroom Learning" [selected] [ref=f3e231] [cursor=pointer]:
+                - generic [ref=f3e232]: "01"
+                - generic [ref=f3e233]: Classroom Learning
+              - tab "02 Arts & Science" [ref=f3e234] [cursor=pointer]:
+                - generic [ref=f3e235]: "02"
+                - generic [ref=f3e236]: Arts & Science
+              - tab "03 Regular Assessment" [ref=f3e237] [cursor=pointer]:
+                - generic [ref=f3e238]: "03"
+                - generic [ref=f3e239]: Regular Assessment
+              - tab "04 Beyond the Classroom" [ref=f3e240] [cursor=pointer]:
+                - generic [ref=f3e241]: "04"
+                - generic [ref=f3e242]: Beyond the Classroom
+          - tabpanel [ref=f3e243]:
+            - generic [ref=f3e244]:
+              - generic [ref=f3e245]:
+                - generic [ref=f3e246]: 01 · Studies up to Class 12 under JKBOSE
+                - heading "Classroom Learning" [level=3] [ref=f3e247]
+                - paragraph [ref=f3e248]: "Structured, concept-driven classroom instruction from foundational stages up to Class 12 under the J&K Board of School Education (UDISE Code: 01110902404)."
+              - list [ref=f3e249]:
+                - listitem [ref=f3e250]: JKBOSE Affiliated Curriculum up to Class 12
+                - listitem [ref=f3e251]: Strong Foundational Literacy & Numeracy
+                - listitem [ref=f3e252]: Attentive Mentorship by 182 Teaching Staff
+                - listitem [ref=f3e253]: Confidence-Building Classroom Environment
+      - region "Our Four Campuses" [ref=f3e254]:
+        - generic [ref=f3e255]:
+          - generic [ref=f3e256]:
+            - heading "Our Four Campuses" [level=2] [ref=f3e257]
+            - generic [ref=f3e258]:
+              - paragraph [ref=f3e259]: Raza Ul Uloom Islamia Higher Secondary School serves approximately 2,400 students across four dedicated campuses in Poonch—Allapir, Parade, Crescent, and ECYES—each upholding disciplined classroom instruction and attentive student mentorship.
+              - paragraph [ref=f3e260]: Guided by 182 committed educators under the YES India Foundation network, our campuses provide serene spaces for scientific inquiry, library study, morning assemblies, sports, and value-based character formation up to Class 12.
+          - tablist "Select Campus" [ref=f3e261]:
+            - tab "01 Allapir Campus" [selected] [ref=f3e262] [cursor=pointer]:
+              - generic [ref=f3e263]: "01"
+              - generic [ref=f3e264]: Allapir Campus
+            - tab "02 Parade Campus" [ref=f3e265] [cursor=pointer]:
+              - generic [ref=f3e266]: "02"
+              - generic [ref=f3e267]: Parade Campus
+            - tab "03 Crescent Campus" [ref=f3e268] [cursor=pointer]:
+              - generic [ref=f3e269]: "03"
+              - generic [ref=f3e270]: Crescent Campus
+            - tab "04 ECYES Campus" [ref=f3e271] [cursor=pointer]:
+              - generic [ref=f3e272]: "04"
+              - generic [ref=f3e273]: ECYES Campus
+          - tabpanel [ref=f3e274]:
+            - generic [ref=f3e275]:
+              - img "Allapir Campus" [ref=f3e276]
+              - generic [ref=f3e277]:
+                - generic [ref=f3e278]: 01 · Allapir Campus
+                - paragraph [ref=f3e279]: Dedicated learning wing upholding structured classroom instruction, discipline and supportive student mentorship.
+              - link "Explore Campuses" [ref=f3e280] [cursor=pointer]:
+                - /url: /campus
+      - region "Alumni Network" [ref=f3e284]:
+        - generic [ref=f3e287]:
+          - generic [ref=f3e288]:
+            - generic [ref=f3e289]: Global Community
+            - paragraph [ref=f3e290]: 10,000+
+            - heading "Alumni Network" [level=2] [ref=f3e291]
+            - paragraph [ref=f3e292]: More than 10,000 alumni. Former students of the school are invited to register.
+            - generic [ref=f3e293]:
+              - link "Alumni Registration" [ref=f3e294] [cursor=pointer]:
+                - /url: https://alumni.yesindiafoundation.com/
+              - link "Explore Network" [ref=f3e298] [cursor=pointer]:
+                - /url: /alumni
+          - generic [ref=f3e300]:
+            - paragraph [ref=f3e301]: Over approximately 85 years of educational service, Raza Ul Uloom Islamia Higher Secondary School has nurtured more than 10,000 alumni who have gone on to serve with distinction across Jammu & Kashmir, India and abroad.
+            - list [ref=f3e302]:
+              - listitem [ref=f3e303]:
+                - generic [ref=f3e304]: "01"
+                - generic [ref=f3e305]: Civil Services & Public Administration
+              - listitem [ref=f3e306]:
+                - generic [ref=f3e307]: "02"
+                - generic [ref=f3e308]: Defence & Armed Forces
+              - listitem [ref=f3e309]:
+                - generic [ref=f3e310]: "03"
+                - generic [ref=f3e311]: Policing & Law Enforcement
+              - listitem [ref=f3e312]:
+                - generic [ref=f3e313]: "04"
+                - generic [ref=f3e314]: Education & Academia
+              - listitem [ref=f3e315]:
+                - generic [ref=f3e316]: "05"
+                - generic [ref=f3e317]: Medicine, Engineering & Diverse Professions
+      - region [ref=f3e318]:
+        - generic [ref=f3e319]:
+          - generic [ref=f3e320]:
+            - generic [ref=f3e321]:
+              - generic [ref=f3e322]: Campus Photographs
+              - heading "Life Across Our Four Campuses" [level=2] [ref=f3e323]
+              - paragraph [ref=f3e324]: Click or tap any photograph to open the full-screen viewer with swipe and keyboard navigation.
+            - link "Full Campus Gallery" [ref=f3e326] [cursor=pointer]:
+              - /url: /campus#campus-gallery
+          - generic [ref=f3e330]:
+            - 'button "View larger photograph: Parade Campus (Main)" [ref=f3e331] [cursor=pointer]':
+              - img "Raza Ul Uloom Islamia Higher Secondary School Main Parade Campus" [ref=f3e332]
+              - generic [ref=f3e333]:
+                - generic [ref=f3e334]: Campus
+                - paragraph [ref=f3e335]: Parade Campus (Main)
+            - 'button "View larger photograph: Allapir Campus" [ref=f3e336] [cursor=pointer]':
+              - img "Allapir Campus of Raza Ul Uloom Islamia Higher Secondary School" [ref=f3e337]
+              - generic [ref=f3e338]:
+                - generic [ref=f3e339]: Campus
+                - paragraph [ref=f3e340]: Allapir Campus
+            - 'button "View larger photograph: Crescent Campus" [ref=f3e341] [cursor=pointer]':
+              - img "Crescent Campus of Raza Ul Uloom Islamia Higher Secondary School" [ref=f3e342]
+              - generic [ref=f3e343]:
+                - generic [ref=f3e344]: Campus
+                - paragraph [ref=f3e345]: Crescent Campus
+            - 'button "View larger photograph: ECYES Campus" [ref=f3e346] [cursor=pointer]':
+              - img "ECYES Campus of Raza Ul Uloom Islamia Higher Secondary School" [ref=f3e347]
+              - generic [ref=f3e348]:
+                - generic [ref=f3e349]: Campus
+                - paragraph [ref=f3e350]: ECYES Campus
+      - region "Be Part of a Journey of Knowledge and Excellence." [ref=f3e351]:
+        - generic [ref=f3e357]:
+          - generic [ref=f3e358]:
+            - generic [ref=f3e359]: Admissions & Enquiries
+            - heading "Be Part of a Journey of Knowledge and Excellence." [level=2] [ref=f3e360]
+            - paragraph [ref=f3e361]: Connect with our office for admissions guidance, Arts & Science streams, campus visits and general enquiries.
+          - generic [ref=f3e362]:
+            - link "Submit Admission Enquiry" [ref=f3e363] [cursor=pointer]:
+              - /url: /contact#contact-form
+            - link "Contact School Office" [ref=f3e367] [cursor=pointer]:
+              - /url: /contact
+  - contentinfo [ref=f3e369]:
+    - generic [ref=f3e370]:
+      - generic [ref=f3e371]:
+        - generic [ref=f3e372]:
+          - link "RAZA UL ULOOM ISLAMIA HIGHER SECONDARY SCHOOL" [ref=f3e373] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f3e374]:
+              - generic [ref=f3e375]: RAZA UL ULOOM ISLAMIA
+              - heading "HIGHER SECONDARY SCHOOL" [level=2] [ref=f3e376]
+          - paragraph [ref=f3e377]: “Rooted in legacy, guided by values, and committed to shaping the future.”
+        - generic [ref=f3e378]:
+          - heading "Institution" [level=3] [ref=f3e379]
+          - list [ref=f3e380]:
+            - listitem [ref=f3e381]:
+              - link "Home" [ref=f3e382] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f3e383]:
+              - link "About Us" [ref=f3e384] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f3e385]:
+              - link "MD's Message" [ref=f3e386] [cursor=pointer]:
+                - /url: /#md-message
+            - listitem [ref=f3e387]:
+              - link "Principal's Message" [ref=f3e388] [cursor=pointer]:
+                - /url: /about#principal-message
+            - listitem [ref=f3e389]:
+              - link "Academics" [ref=f3e390] [cursor=pointer]:
+                - /url: /#academics
+            - listitem [ref=f3e391]:
+              - link "Campuses" [ref=f3e392] [cursor=pointer]:
+                - /url: /campus
+            - listitem [ref=f3e393]:
+              - link "Alumni" [ref=f3e394] [cursor=pointer]:
+                - /url: /alumni
+            - listitem [ref=f3e395]:
+              - link "News & Notices" [ref=f3e396] [cursor=pointer]:
+                - /url: /news
+            - listitem [ref=f3e397]:
+              - link "Contact" [ref=f3e398] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=f3e399]:
+          - heading "Portals & Links" [level=3] [ref=f3e400]
+          - list [ref=f3e401]:
+            - listitem [ref=f3e402]:
+              - link "Parent / Staff Login" [ref=f3e403] [cursor=pointer]:
+                - /url: https://my-ruihss.web.app
+            - listitem [ref=f3e404]:
+              - link "Alumni Registration" [ref=f3e405] [cursor=pointer]:
+                - /url: https://alumni.yesindiafoundation.com/
+            - listitem [ref=f3e406]:
+              - link "YES India Foundation" [ref=f3e407] [cursor=pointer]:
+                - /url: https://web.yesindiafoundation.com/
+            - listitem [ref=f3e408]:
+              - link "Admission Enquiry" [ref=f3e409] [cursor=pointer]:
+                - /url: /contact#contact-form
+            - listitem [ref=f3e410]:
+              - link "Campus Gallery" [ref=f3e411] [cursor=pointer]:
+                - /url: /campus#campus-gallery
+        - generic [ref=f3e412]:
+          - heading "School Office" [level=3] [ref=f3e413]
+          - list [ref=f3e414]:
+            - listitem [ref=f3e415]:
+              - generic [ref=f3e419]: Gousia Market, Near Parade Ground, Poonch, J&K 185101
+            - listitem [ref=f3e420]:
+              - link "yesruihss@gmail.com" [ref=f3e424] [cursor=pointer]:
+                - /url: mailto:yesruihss@gmail.com
+            - listitem [ref=f3e425]:
+              - link "+91 1965 222886" [ref=f3e428] [cursor=pointer]:
+                - /url: tel:+911965222886
+          - link "View Poonch Location" [ref=f3e429] [cursor=pointer]:
+            - /url: https://www.google.com/maps/search/?api=1&query=Raza+Ul+Uloom+Islamia+Higher+Secondary+School+Gousia+Market+Poonch
+      - generic [ref=f3e431]:
+        - paragraph [ref=f3e432]: © 2026 RAZA UL ULOOM ISLAMIA HIGHER SECONDARY SCHOOL, Poonch. All rights reserved.
+        - generic [ref=f3e433]:
+          - link "Institutional Profile" [ref=f3e434] [cursor=pointer]:
+            - /url: /about
+          - link "Campus" [ref=f3e435] [cursor=pointer]:
+            - /url: /campus
+          - link "Notices" [ref=f3e436] [cursor=pointer]:
+            - /url: /news
+          - link "Enquiries" [ref=f3e437] [cursor=pointer]:
+            - /url: /contact
+  - button "Open Next.js Dev Tools" [ref=f3e443] [cursor=pointer]

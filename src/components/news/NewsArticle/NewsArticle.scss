@@ -1,0 +1,204 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.news-article {
+  background-color: $white;
+  padding-top: calc(#{$navbar-height} + 3.5rem);
+
+  &__container {
+    @include container($container-max);
+  }
+
+  &__container-narrow {
+    @include container($container-narrow);
+  }
+
+  &__header-wrap {
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.75rem;
+    border-bottom: 1px solid $border;
+  }
+
+  &__category {
+    @include eyebrow($primary);
+    margin-top: 1.75rem;
+    margin-bottom: 1rem;
+  }
+
+  &__title {
+    letter-spacing: -0.03em;
+    margin-bottom: 1.25rem;
+  }
+
+  &__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.76rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $muted;
+  }
+
+  &__featured-image {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    max-height: 600px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: $radius-sm;
+    background-color: $primary;
+    margin-bottom: 3rem;
+  }
+
+  &__img {
+    object-fit: cover;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 1.45rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid $border;
+
+    p {
+      font-size: 1.04rem;
+      line-height: 1.85;
+      color: $charcoal;
+    }
+  }
+
+  &__lead {
+    font-size: clamp(1.18rem, 1.75vw, 1.42rem) !important;
+    line-height: 1.58 !important;
+    color: $primary !important;
+  }
+
+  &__highlights {
+    margin-top: 1rem;
+    padding: 2rem;
+    border-radius: $radius-sm;
+    background-color: $secondary;
+    border: 1px solid $border;
+    border-left: 3px solid $accent;
+
+    h2 {
+      font-size: 1.3rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+
+      li {
+        position: relative;
+        padding-left: 1.1rem;
+        font-size: 0.94rem;
+        color: $charcoal;
+
+        &::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          top: 0.6rem;
+          width: 8px;
+          height: 1px;
+          background-color: $accent;
+        }
+      }
+    }
+  }
+
+  &__back-row {
+    padding-block: 2.5rem 4rem;
+  }
+
+  &__back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-height: 44px;
+    padding: 0.65rem 1.35rem;
+    border-radius: $radius-sm;
+    background-color: $white;
+    border: 1px solid $border-strong;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $primary;
+    transition:
+      background-color $duration-fast $ease-standard,
+      color $duration-fast $ease-standard,
+      border-color $duration-fast $ease-standard;
+    @include focus-ring($accent);
+
+    &:hover {
+      background-color: $primary;
+      border-color: $primary;
+      color: $white;
+    }
+  }
+
+  &__related {
+    @include section-padding();
+    background-color: $secondary;
+    border-top: 1px solid $border;
+  }
+
+  &__related-heading {
+    margin-bottom: 2.25rem;
+  }
+
+  &__related-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    @include md {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  &__related-card {
+    @include modern-card($radius-sm);
+    padding: 1.75rem;
+
+    a {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      gap: 0.85rem;
+      @include focus-ring($accent);
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+      line-height: 1.35;
+      color: $primary;
+    }
+  }
+
+  &__related-cat {
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: $accent;
+  }
+
+  &__related-footer {
+    margin-top: auto;
+    padding-top: 0.85rem;
+    border-top: 1px solid $border;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.76rem;
+    color: $muted;
+  }
+}

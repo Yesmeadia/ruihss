@@ -1,0 +1,13 @@
+@use "../../../styles/variables" as *;
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: $z-progress;
+  background-color: $accent;
+  transform-origin: 0% 50%;
+  pointer-events: none;
+}

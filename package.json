@@ -1,0 +1,35 @@
+{
+  "name": "raza-ul-uloom-school",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint",
+    "audit": "pnpm audit --prod"
+  },
+  "dependencies": {
+    "axios": "^1.21.1",
+    "formik": "^2.4.9",
+    "framer-motion": "^14.14.0",
+    "lenis": "^1.3.28",
+    "lucide-react": "^1.80.0",
+    "next": "^16.4.6",
+    "nodemailer": "^10.6.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sass": "^1.108.2",
+    "swiper": "^14.4.0",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.10",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.1",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "typescript": "^5.9.3"
+  }
+}

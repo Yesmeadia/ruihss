@@ -1,0 +1,186 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.site-footer {
+  position: relative;
+  background-color: $primary;
+  color: $white;
+
+  &__container {
+    @include container($container-max);
+    padding-top: clamp(3.5rem, 5.5vw, 5rem);
+    padding-bottom: clamp(1.75rem, 3vw, 2.5rem);
+  }
+
+  &__top {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding-bottom: clamp(2.5rem, 4.5vw, 3.5rem);
+    border-bottom: 1px solid $border-dark;
+
+    @include md {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include lg {
+      grid-template-columns: 1.45fr 1fr 1fr 1.25fr;
+      gap: 3rem;
+    }
+  }
+
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+    @include focus-ring($accent);
+  }
+
+  &__brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.18rem;
+  }
+
+  &__brand-name {
+    font-family: $font-heading;
+    font-size: 0.94rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $white;
+    line-height: 1.25;
+  }
+
+  &__brand-sub {
+    font-family: $font-heading;
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $accent;
+    line-height: 1.25;
+    margin: 0;
+  }
+
+  &__desc {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: rgba($white, 0.78);
+    max-width: 36ch;
+    margin-bottom: 1rem;
+  }
+
+  &__motto {
+    font-size: 0.86rem;
+    color: $accent;
+  }
+
+  &__heading {
+    font-family: $font-body;
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: $white;
+    margin-bottom: 1.15rem;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  &__link {
+    font-size: 0.88rem;
+    color: rgba($white, 0.78);
+    transition:
+      color $duration-fast $ease-standard,
+      transform $duration-fast $ease-standard;
+    display: inline-block;
+    @include focus-ring($accent);
+
+    &:hover {
+      color: $accent;
+      transform: translateX(3px);
+    }
+  }
+
+  &__contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin-bottom: 1.35rem;
+
+    li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: rgba($white, 0.8);
+
+      svg {
+        color: $accent;
+        flex-shrink: 0;
+        margin-top: 3px;
+      }
+
+      a:hover {
+        color: $accent;
+      }
+    }
+  }
+
+  &__directions {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 40px;
+    padding: 0.55rem 1.15rem;
+    border-radius: $radius-sm;
+    background-color: rgba($white, 0.08);
+    border: 1px solid rgba($accent, 0.55);
+    font-size: 0.8rem;
+    color: $accent;
+    transition:
+      background-color $duration-fast $ease-standard,
+      color $duration-fast $ease-standard;
+
+    &:hover {
+      background-color: $accent;
+      color: $primary;
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
+    padding-top: 1.75rem;
+    text-align: center;
+  }
+
+  &__copyright {
+    font-size: 0.82rem;
+    color: rgba($white, 0.68);
+  }
+
+  &__bottom-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.35rem;
+
+    a {
+      font-size: 0.8rem;
+      color: rgba($white, 0.72);
+      transition: color $duration-fast $ease-standard;
+
+      &:hover {
+        color: $accent;
+      }
+    }
+  }
+}

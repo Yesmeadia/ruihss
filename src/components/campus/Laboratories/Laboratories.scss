@@ -1,0 +1,78 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.campus-labs {
+  @include section-padding();
+  background-color: $white;
+
+  &__container {
+    @include container($container-max);
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+
+    @include lg {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.25rem;
+    }
+  }
+
+  &__item {
+    @include modern-card($radius-xl);
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__body {
+    padding: clamp(1.5rem, 2.75vw, 2.15rem);
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+
+    h3 {
+      font-size: 1.3rem;
+      color: $primary;
+    }
+
+    p {
+      font-size: 0.94rem;
+      line-height: 1.7;
+      color: $muted;
+    }
+  }
+
+  &__meta {
+    @include eyebrow($accent);
+  }
+
+  &__highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid $border;
+
+    li {
+      position: relative;
+      padding-left: 1rem;
+      font-size: 0.9rem;
+      color: $charcoal;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.58rem;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background-color: $accent;
+      }
+    }
+  }
+}

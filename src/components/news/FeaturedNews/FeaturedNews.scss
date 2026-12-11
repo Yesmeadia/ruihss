@@ -1,0 +1,114 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.featured-news {
+  padding-top: clamp(2.5rem, 4.5vw, 3.75rem);
+  padding-bottom: clamp(1.25rem, 2.5vw, 2rem);
+  background-color: $white;
+
+  &__container {
+    @include container($container-max);
+  }
+
+  &__card {
+    @include modern-card($radius-xl);
+    padding: 0;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: stretch;
+
+    @include lg {
+      grid-template-columns: 1.15fr 0.85fr;
+    }
+  }
+
+  &__media-link {
+    display: block;
+    height: 100%;
+    @include focus-ring($accent);
+
+    &:hover .featured-news__img {
+      transform: scale(1.045);
+    }
+  }
+
+  &__media {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    height: 100%;
+    overflow: hidden;
+    background-color: $primary;
+  }
+
+  &__img {
+    object-fit: cover;
+    transition: transform $duration-slow $ease-editorial;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  }
+
+  &__badge {
+    @include eyebrow($accent);
+  }
+
+  &__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem;
+    font-size: 0.78rem;
+    color: $muted;
+  }
+
+  &__title {
+    font-size: clamp(1.55rem, 2.6vw, 2.2rem);
+    color: $primary;
+    letter-spacing: -0.025em;
+    line-height: 1.18;
+
+    a {
+      transition: color $duration-fast $ease-standard;
+      @include focus-ring($accent);
+
+      &:hover {
+        color: $accent;
+      }
+    }
+  }
+
+  &__excerpt {
+    color: $muted;
+    font-size: 0.94rem;
+    line-height: 1.7;
+    max-width: 54ch;
+  }
+
+  &__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    width: fit-content;
+    padding: 0.65rem 1.35rem;
+    border-radius: $radius-sm;
+    background-color: $primary;
+    font-size: 0.84rem;
+    color: $white;
+    transition:
+      background-color $duration-fast $ease-standard,
+      color $duration-fast $ease-standard;
+    @include focus-ring($accent);
+
+    &:hover {
+      background-color: $accent;
+      color: $primary;
+    }
+  }
+}

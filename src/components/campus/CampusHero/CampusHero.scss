@@ -1,0 +1,56 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.campus-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: $primary;
+  color: $white;
+  overflow: hidden;
+  border-bottom: 2px solid $accent;
+  padding-top: calc(#{$navbar-height} + clamp(2rem, 3.5vw, 3.25rem));
+  padding-bottom: clamp(2.75rem, 5vw, 4.25rem);
+
+  &__media {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  &__img {
+    object-fit: cover;
+    opacity: 0.38;
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba($primary, 0.82);
+  }
+
+  &__container {
+    @include container($container-max);
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  &__eyebrow {
+    @include eyebrow-dark;
+    margin-top: 0.75rem;
+  }
+
+  &__title {
+    color: $white;
+    max-width: 21ch;
+  }
+
+  &__lead {
+    color: rgba($secondary, 0.86);
+    max-width: 58ch;
+    font-size: clamp(1rem, 1.35vw, 1.18rem);
+  }
+}

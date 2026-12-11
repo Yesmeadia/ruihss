@@ -1,0 +1,123 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.about-history {
+  @include section-padding();
+  background-color: $white;
+
+  &__container {
+    @include container($container-max);
+  }
+
+  &__intro-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: clamp(2rem, 4.5vw, 4rem);
+    align-items: center;
+    padding-bottom: clamp(2.5rem, 4.5vw, 4rem);
+
+    @include lg {
+      grid-template-columns: 1fr 1.05fr;
+    }
+  }
+
+  &__eyebrow {
+    @include eyebrow($accent);
+    margin-bottom: 0.75rem;
+  }
+
+  &__title {
+    margin-bottom: 1.15rem;
+    color: $primary;
+    letter-spacing: -0.025em;
+  }
+
+  &__lead {
+    font-size: clamp(1.06rem, 1.35vw, 1.22rem);
+    line-height: 1.62;
+    color: $primary;
+    margin-bottom: 1rem;
+  }
+
+  &__body {
+    color: $muted;
+    font-size: 0.95rem;
+    line-height: 1.72;
+    max-width: 60ch;
+    margin-bottom: 0.9rem;
+  }
+
+  &__quote {
+    margin-top: 1.25rem;
+    padding: 1.15rem 1.4rem;
+    border-radius: $radius-md;
+    border-left: 3.5px solid $accent;
+    background-color: $secondary-alt;
+    color: $primary;
+    font-size: 0.98rem;
+    line-height: 1.6;
+  }
+
+  &__timeline-block {
+    padding-top: clamp(2rem, 4vw, 3.25rem);
+    border-top: 1px solid $border;
+  }
+
+  &__timeline {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+
+    @include md {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__milestone {
+    @include modern-card($radius-lg);
+    border-left: 3.5px solid $accent;
+    padding: clamp(1.5rem, 2.75vw, 2.15rem);
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  &__milestone-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  &__milestone-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: $radius-sm;
+    background-color: rgba($accent, 0.2);
+    color: $primary;
+    font-size: 0.86rem;
+  }
+
+  &__milestone-era {
+    font-size: 0.74rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $accent;
+  }
+
+  &__milestone-body {
+    h3 {
+      font-size: 1.18rem;
+      color: $primary;
+      margin-bottom: 0.45rem;
+    }
+
+    p {
+      font-size: 0.92rem;
+      line-height: 1.68;
+      color: $muted;
+    }
+  }
+}

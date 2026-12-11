@@ -1,0 +1,138 @@
+[      95ms] [ERROR] ./src/components/about/AboutHero/AboutHero.scss
+Error: Error evaluating Node.js code
+Error: Undefined variable.
+  ╷
+8 │   background-color: $primary;
+  │                     ^^^^^^^^
+  ╵
+  src\components\about\AboutHero\AboutHero.scss 8:21  root stylesheet
+  (from E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\build\webpack\loaders\resolve-url-loader\index.js, E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\compiled\sass-loader\cjs.js)
+Caused by: Error: Undefined variable.
+  ╷
+8 │   background-color: $primary;
+  │                     ^^^^^^^^
+  ╵
+  src\components\about\AboutHero\AboutHero.scss 8:21  root stylesheet
+    [at Object.wrapException (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:2353:47)]
+    [at E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94532:23]
+    [at _wrapJsFunctionForAsync_closure.$protected (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:5024:15)]
+    [at _wrapJsFunctionForAsync_closure.call$2 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:39627:12)]
+    [at Object._asyncStartSync (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:4988:20)]
+    [at _EvaluateVisitor2.visitVariableExpression$body$_EvaluateVisitor0 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94538:16)]
+    [at _EvaluateVisitor2.visitVariableExpression$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94512:19)]
+    [at VariableExpression0.accept$1$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:134616:22)]
+    [at VariableExpression0.accept$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:134619:19)]
+    [at E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:92547:41] @ http://localhost:3000/_next/static/chunks/0t01_next_dist_1lz7-8xqgct1c._.js:1802
+[     199ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:1
+[     256ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/0its_react-dom_cjs_react-dom-client_development_20twiq09w9ur-.js:16703
+[     285ms] Error: ./src/components/about/AboutHero/AboutHero.scss
+Error: Error evaluating Node.js code
+Error: Undefined variable.
+  ╷
+8 │   background-color: $primary;
+  │                     ^^^^^^^^
+  ╵
+  src\components\about\AboutHero\AboutHero.scss 8:21  root stylesheet
+  (from E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\build\webpack\loaders\resolve-url-loader\index.js, E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\compiled\sass-loader\cjs.js)
+Caused by: Error: Undefined variable.
+  ╷
+8 │   background-color: $primary;
+  │                     ^^^^^^^^
+  ╵
+  src\components\about\AboutHero\AboutHero.scss 8:21  root stylesheet
+    [at Object.wrapException (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:2353:47)]
+    [at E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94532:23]
+    [at _wrapJsFunctionForAsync_closure.$protected (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:5024:15)]
+    [at _wrapJsFunctionForAsync_closure.call$2 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:39627:12)]
+    [at Object._asyncStartSync (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:4988:20)]
+    [at _EvaluateVisitor2.visitVariableExpression$body$_EvaluateVisitor0 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94538:16)]
+    [at _EvaluateVisitor2.visitVariableExpression$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94512:19)]
+    [at VariableExpression0.accept$1$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:134616:22)]
+    [at VariableExpression0.accept$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:134619:19)]
+    [at E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:92547:41]
+
+
+    at Object.getCompilationErrors (file://E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\server\dev\hot-reloader-turbopack.js:1566:37)
+    at DevBundlerService.getCompilationError (file://E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\server\lib\dev-bundler-service.js:66:55)
+    at DevServer.getCompilationError (file://E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\server\dev\next-dev-server.js:695:42)
+    at DevServer.findPageComponents (file://E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\server\dev\next-dev-server.js:665:43)
+    at async DevServer.renderErrorToResponseImpl (file://E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\server\base-server.js:2068:26)
+[     284ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/0t01_next_dist_1lz7-8xqgct1c._.js:745
+[     288ms] [ERROR] ./src/components/about/AboutHero/AboutHero.scss
+Error: Error evaluating Node.js code
+Error: Undefined variable.
+  ╷
+8 │   background-color: $primary;
+  │                     ^^^^^^^^
+  ╵
+  src\components\about\AboutHero\AboutHero.scss 8:21  root stylesheet
+  (from E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\build\webpack\loaders\resolve-url-loader\index.js, E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\compiled\sass-loader\cjs.js)
+Caused by: Error: Undefined variable.
+  ╷
+8 │   background-color: $primary;
+  │                     ^^^^^^^^
+  ╵
+  src\components\about\AboutHero\AboutHero.scss 8:21  root stylesheet
+    [at Object.wrapException (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:2353:47)]
+    [at E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94532:23]
+    [at _wrapJsFunctionForAsync_closure.$protected (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:5024:15)]
+    [at _wrapJsFunctionForAsync_closure.call$2 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:39627:12)]
+    [at Object._asyncStartSync (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:4988:20)]
+    [at _EvaluateVisitor2.visitVariableExpression$body$_EvaluateVisitor0 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94538:16)]
+    [at _EvaluateVisitor2.visitVariableExpression$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94512:19)]
+    [at VariableExpression0.accept$1$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:134616:22)]
+    [at VariableExpression0.accept$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:134619:19)]
+    [at E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:92547:41] @ http://localhost:3000/_next/static/chunks/0t01_next_dist_1lz7-8xqgct1c._.js:1802
+[     366ms] [ERROR] ./src/components/about/AboutHero/AboutHero.scss
+Error: Error evaluating Node.js code
+Error: Undefined variable.
+  ╷
+8 │   background-color: $primary;
+  │                     ^^^^^^^^
+  ╵
+  src\components\about\AboutHero\AboutHero.scss 8:21  root stylesheet
+  (from E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\build\webpack\loaders\resolve-url-loader\index.js, E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\compiled\sass-loader\cjs.js)
+Caused by: Error: Undefined variable.
+  ╷
+8 │   background-color: $primary;
+  │                     ^^^^^^^^
+  ╵
+  src\components\about\AboutHero\AboutHero.scss 8:21  root stylesheet
+    [at Object.wrapException (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:2353:47)]
+    [at E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94532:23]
+    [at _wrapJsFunctionForAsync_closure.$protected (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:5024:15)]
+    [at _wrapJsFunctionForAsync_closure.call$2 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:39627:12)]
+    [at Object._asyncStartSync (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:4988:20)]
+    [at _EvaluateVisitor2.visitVariableExpression$body$_EvaluateVisitor0 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94538:16)]
+    [at _EvaluateVisitor2.visitVariableExpression$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94512:19)]
+    [at VariableExpression0.accept$1$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:134616:22)]
+    [at VariableExpression0.accept$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:134619:19)]
+    [at E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:92547:41] @ http://localhost:3000/_next/static/chunks/0t01_next_dist_1lz7-8xqgct1c._.js:1802
+[     448ms] [ERROR] ./src/components/about/AboutHero/AboutHero.scss
+Error: Error evaluating Node.js code
+Error: Undefined variable.
+  ╷
+8 │   background-color: $primary;
+  │                     ^^^^^^^^
+  ╵
+  src\components\about\AboutHero\AboutHero.scss 8:21  root stylesheet
+  (from E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\build\webpack\loaders\resolve-url-loader\index.js, E:\YES INDIA\ruihss\web\node_modules\.pnpm\next@16.4.6_@babel+core@7.2_9581978cfaaf3e7f2d9f96e140fbbfd4\node_modules\next\dist\compiled\sass-loader\cjs.js)
+Caused by: Error: Undefined variable.
+  ╷
+8 │   background-color: $primary;
+  │                     ^^^^^^^^
+  ╵
+  src\components\about\AboutHero\AboutHero.scss 8:21  root stylesheet
+    [at Object.wrapException (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:2353:47)]
+    [at E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94532:23]
+    [at _wrapJsFunctionForAsync_closure.$protected (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:5024:15)]
+    [at _wrapJsFunctionForAsync_closure.call$2 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:39627:12)]
+    [at Object._asyncStartSync (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:4988:20)]
+    [at _EvaluateVisitor2.visitVariableExpression$body$_EvaluateVisitor0 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94538:16)]
+    [at _EvaluateVisitor2.visitVariableExpression$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:94512:19)]
+    [at VariableExpression0.accept$1$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:134616:22)]
+    [at VariableExpression0.accept$1 (E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:134619:19)]
+    [at E:\YES INDIA\ruihss\web\node_modules\.pnpm\sass@1.108.2\node_modules\sass\sass.dart.js:92547:41] @ http://localhost:3000/_next/static/chunks/0t01_next_dist_1lz7-8xqgct1c._.js:1802
+[   43589ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/0t01_next_dist_0qrcb-s_m5nht._.js:761
+[   43736ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/0t01_next_dist_0qrcb-s_m5nht._.js:761
+[   46894ms] [WARNING] The resource http://localhost:3000/_next/static/chunks/src_1u5jrr5gwns0f._.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:1

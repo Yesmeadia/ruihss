@@ -1,0 +1,36 @@
+@use "../../../styles/variables" as *;
+
+.image-reveal {
+  margin: 0;
+  width: 100%;
+
+  &__frame {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: $radius-xl;
+    background-color: $secondary-alt;
+  }
+
+  &__inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__img {
+    object-fit: cover;
+    object-position: center;
+    transition: transform $duration-slow $ease-editorial;
+  }
+
+  &:hover &__img {
+    transform: scale(1.04);
+  }
+
+  &__caption {
+    margin-top: 0.7rem;
+    font-size: 0.82rem;
+    color: $muted;
+  }
+}

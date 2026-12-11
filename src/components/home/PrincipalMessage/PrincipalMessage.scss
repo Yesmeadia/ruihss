@@ -1,0 +1,95 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.home-principal {
+  @include section-padding();
+  background-color: $white;
+
+  &__container {
+    @include container($container-max);
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: clamp(2rem, 4.5vw, 4rem);
+    align-items: center;
+
+    @include lg {
+      grid-template-columns: 310px 1fr;
+    }
+  }
+
+  &__media {
+    width: 100%;
+    max-width: 300px;
+    margin-inline: auto;
+
+    @include lg {
+      max-width: 310px;
+      margin-inline: 0;
+    }
+  }
+
+  &__portrait {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: $radius-lg;
+    overflow: hidden;
+    background-color: $primary;
+  }
+
+  &__img {
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  &__eyebrow {
+    @include eyebrow($accent);
+  }
+
+  &__heading {
+    color: $primary;
+    font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+    margin: 0;
+  }
+
+  &__paragraphs {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+
+    p {
+      font-size: 0.97rem;
+      line-height: 1.76;
+      color: $muted;
+      max-width: 64ch;
+    }
+  }
+
+  &__signature {
+    margin-top: 0.65rem;
+    padding-left: 1rem;
+    border-left: 3px solid $accent;
+  }
+
+  &__name {
+    font-size: 1.12rem;
+    color: $primary;
+    margin-bottom: 0.15rem;
+  }
+
+  &__role {
+    font-size: 0.82rem;
+    color: $muted;
+  }
+}

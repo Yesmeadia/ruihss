@@ -1,0 +1,196 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.contact-form-card {
+  background-color: $white;
+  border: 1px solid $border;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-md;
+  padding: clamp(1.75rem, 3.5vw, 3rem);
+
+  &__header {
+    margin-bottom: 1.75rem;
+    padding-bottom: 1.35rem;
+    border-bottom: 1px solid $border;
+  }
+
+  &__eyebrow {
+    @include eyebrow($accent);
+    margin-bottom: 0.65rem;
+  }
+
+  &__title {
+    font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+    color: $primary;
+    letter-spacing: -0.025em;
+    margin-bottom: 0.45rem;
+  }
+
+  &__subtitle {
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: $muted;
+  }
+
+  &__alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+    border-radius: $radius-md;
+    border: 1px solid transparent;
+    font-size: 0.92rem;
+
+    svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    p {
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: inherit;
+    }
+
+    &--success {
+      background-color: rgba($success, 0.08);
+      border-color: rgba($success, 0.3);
+      color: $success;
+    }
+
+    &--error {
+      background-color: rgba($error, 0.08);
+      border-color: rgba($error, 0.3);
+      color: $error;
+    }
+  }
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+
+  &__honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+
+    @include md {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+
+    label {
+      font-size: 0.8rem;
+      color: $primary;
+
+      span {
+        color: $accent;
+      }
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-height: 46px;
+      padding: 0.8rem 1rem;
+      background-color: $secondary-alt;
+      border: 1px solid $border;
+      border-radius: $radius-sm;
+      font-size: 0.94rem;
+      color: $charcoal;
+      transition:
+        border-color $duration-fast $ease-standard,
+        background-color $duration-fast $ease-standard;
+
+      &::placeholder {
+        color: rgba($muted, 0.78);
+      }
+
+      &:focus {
+        outline: none;
+        border-color: $primary;
+        background-color: $white;
+      }
+
+      &.has-error {
+        border-color: $error;
+      }
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 140px;
+    }
+  }
+
+  &__error {
+    font-size: 0.8rem;
+    color: $error;
+  }
+
+  &__submit-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-top: 0.5rem;
+
+    @include sm {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+
+  &__submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 46px;
+    padding: 0.85rem 1.85rem;
+    background-color: $primary;
+    color: $white;
+    font-size: 0.86rem;
+    border: 1px solid $primary;
+    border-radius: $radius-sm;
+    transition:
+      background-color $duration-fast $ease-standard,
+      color $duration-fast $ease-standard,
+      border-color $duration-fast $ease-standard;
+    @include focus-ring($accent);
+
+    &:hover:not(:disabled) {
+      background-color: $accent;
+      border-color: $accent;
+      color: $primary;
+    }
+
+    &:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+  }
+
+  &__privacy {
+    font-size: 0.8rem;
+    color: $muted;
+    max-width: 34ch;
+  }
+}

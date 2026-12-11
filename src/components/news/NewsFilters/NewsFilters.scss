@@ -1,0 +1,44 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.news-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid $border;
+
+  &__btn {
+    min-height: 40px;
+    padding: 0.55rem 1.25rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border: 1px solid $border;
+    background-color: $white;
+    color: $charcoal;
+    border-radius: $radius-sm;
+    transition:
+      background-color $duration-fast $ease-standard,
+      color $duration-fast $ease-standard,
+      border-color $duration-fast $ease-standard;
+
+    @include focus-ring($accent);
+
+    &:hover {
+      border-color: $primary;
+      color: $primary;
+    }
+
+    &--active {
+      background-color: $primary;
+      border-color: $primary;
+      color: $white;
+
+      &:hover {
+        color: $white;
+      }
+    }
+  }
+}

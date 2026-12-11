@@ -1,0 +1,44 @@
+@use "../styles/variables" as *;
+@use "../styles/mixins" as *;
+
+.not-found {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  padding-top: calc(#{$navbar-height} + 4rem);
+  padding-bottom: 5rem;
+  background-color: $secondary;
+
+  &__container {
+    @include container($container-narrow);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  &__code {
+    font-family: $font-heading;
+    font-size: clamp(3.5rem, 8vw, 6rem);
+    color: $accent;
+    line-height: 1;
+  }
+
+  &__title {
+    margin: 0;
+  }
+
+  &__text {
+    color: $muted;
+    max-width: 50ch;
+  }
+
+  &__actions {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+}

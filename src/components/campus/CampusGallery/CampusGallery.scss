@@ -1,0 +1,222 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.campus-gallery {
+  @include section-padding();
+  background-color: $secondary;
+
+  &__container {
+    @include container($container-max);
+  }
+
+  &__filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 2.25rem;
+  }
+
+  &__filter {
+    min-height: 40px;
+    padding: 0.55rem 1.25rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border: 1px solid $border;
+    background-color: $white;
+    color: $charcoal;
+    border-radius: $radius-sm;
+    transition:
+      background-color $duration-fast $ease-standard,
+      color $duration-fast $ease-standard,
+      border-color $duration-fast $ease-standard;
+
+    @include focus-ring($accent);
+
+    &:hover {
+      border-color: $primary;
+      color: $primary;
+    }
+
+    &--active {
+      background-color: $primary;
+      border-color: $primary;
+      color: $white;
+
+      &:hover {
+        color: $white;
+      }
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    @include md {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__card {
+    @include modern-card($radius-sm);
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    @include focus-ring($accent);
+
+    &:hover {
+      .campus-gallery__img {
+        transform: scale(1.045);
+      }
+    }
+  }
+
+  &__media {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: $primary;
+  }
+
+  &__img {
+    object-fit: cover;
+    transition: transform $duration-slow $ease-editorial;
+  }
+
+  &__expand {
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0.75rem;
+    width: 38px;
+    height: 38px;
+    border-radius: $radius-sm;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: $primary;
+    border: 1px solid $accent;
+    color: $accent;
+  }
+
+  &__info {
+    padding: 1.25rem 1.35rem 1.4rem;
+    border-top: 1px solid $border;
+  }
+
+  &__cat {
+    display: inline-block;
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: $accent;
+    margin-bottom: 0.35rem;
+  }
+
+  &__caption {
+    font-size: 1.05rem;
+    color: $primary;
+    line-height: 1.38;
+  }
+}
+
+.campus-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: $z-lightbox;
+  background-color: rgba($primary, 0.96);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+
+  &__inner {
+    width: 100%;
+    max-width: 1120px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  &__close {
+    align-self: flex-end;
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: $white;
+    border: 1px solid $border-dark;
+    border-radius: $radius-sm;
+    @include focus-ring($accent);
+
+    &:hover {
+      border-color: $accent;
+      color: $accent;
+    }
+  }
+
+  &__stage {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  &__frame {
+    position: relative;
+    width: 100%;
+    height: min(68vh, 640px);
+    border-radius: $radius-sm;
+    overflow: hidden;
+    cursor: grab;
+
+    &:active {
+      cursor: grabbing;
+    }
+  }
+
+  &__img {
+    object-fit: contain;
+  }
+
+  &__nav {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: $white;
+    border: 1px solid $border-dark;
+    border-radius: $radius-sm;
+    @include focus-ring($accent);
+
+    &:hover {
+      border-color: $accent;
+      color: $accent;
+    }
+  }
+
+  &__meta {
+    text-align: center;
+    padding-top: 0.75rem;
+    border-top: 1px solid $border-dark;
+
+    span {
+      display: block;
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: $accent;
+      margin-bottom: 0.35rem;
+    }
+
+    p {
+      font-size: 1.08rem;
+      color: $white;
+    }
+  }
+}

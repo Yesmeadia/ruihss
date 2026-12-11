@@ -1,0 +1,254 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - img "Logo" [ref=e4]
+    - navigation [ref=e5]:
+      - list [ref=e6]:
+        - listitem [ref=e7]:
+          - link "Home" [ref=e8] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e9]:
+          - link "About Us" [ref=e10] [cursor=pointer]:
+            - /url: /about
+        - listitem [ref=e11]:
+          - link "Institutions" [ref=e12] [cursor=pointer]:
+            - /url: /institutions
+        - listitem [ref=e13]:
+          - link "Academic" [ref=e14] [cursor=pointer]:
+            - /url: /academic
+        - listitem [ref=e15]:
+          - link "Alumni" [ref=e16] [cursor=pointer]:
+            - /url: /alumni
+        - listitem [ref=e17]:
+          - link "Gallery" [ref=e18] [cursor=pointer]:
+            - /url: /gallery
+        - listitem [ref=e19]:
+          - link "States" [ref=e20] [cursor=pointer]:
+            - /url: /states
+        - listitem [ref=e21]:
+          - link [ref=e22] [cursor=pointer]:
+            - /url: /contact
+            - button "Contact Us" [ref=e23]
+    - generic [ref=e24] [cursor=pointer]
+  - main [ref=e30]:
+    - generic [ref=e33]:
+      - generic [ref=e35]:
+        - img "banner-0" [ref=e36]
+        - heading "Em" [level=1] [ref=e37]:
+          - text: Em
+          - generic [aria-hidden] [ref=e38]: "|"
+      - generic:
+        - generic:
+          - img "banner-1"
+          - heading "A Child Without Education is Like a Bird Without Wings" [level=1]
+      - generic:
+        - generic:
+          - img "banner-2"
+          - heading "Education Opens the Door to Freedom and Opportunity" [level=1]
+      - generic:
+        - generic:
+          - img "banner-3"
+    - region "Latest Updates" [ref=e39]:
+      - generic [ref=e40]:
+        - generic [ref=e41]: Latest Updates
+        - generic [ref=e43]:
+          - generic [ref=e45]:
+            - link "28-30 Dec 2026 AHIBBA SUMMIT 7.0 28 to 30 December 2026 at YESUQ, Kerala." [ref=e47] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=e48]:
+                - generic [ref=e49]: 28-30
+                - generic [ref=e50]: Dec 2026
+              - generic [ref=e51]:
+                - generic [ref=e52]: AHIBBA SUMMIT 7.0
+                - generic [ref=e53]: 28 to 30 December 2026 at YESUQ, Kerala.
+            - link "31 Dec 2026 PRINCIPALS' SUMMIT Principals meet for all principals of YES India institutes on 31 December 2026." [ref=e55] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=e56]:
+                - generic [ref=e57]: "31"
+                - generic [ref=e58]: Dec 2026
+              - generic [ref=e59]:
+                - generic [ref=e60]: PRINCIPALS' SUMMIT
+                - generic [ref=e61]: Principals meet for all principals of YES India institutes on 31 December 2026.
+            - link "29 Nov 2026 ENTRANTS' SUMMIT 2026 Entrace summit for all new entrance of YES India institutes on 29 November 2026." [ref=e63] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=e64]:
+                - generic [ref=e65]: "29"
+                - generic [ref=e66]: Nov 2026
+              - generic [ref=e67]:
+                - generic [ref=e68]: ENTRANTS' SUMMIT 2026
+                - generic [ref=e69]: Entrace summit for all new entrance of YES India institutes on 29 November 2026.
+          - generic [ref=e70]:
+            - link "28-30 Dec 2026 AHIBBA SUMMIT 7.0 28 to 30 December 2026 at YESUQ, Kerala." [ref=e72] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=e73]:
+                - generic [ref=e74]: 28-30
+                - generic [ref=e75]: Dec 2026
+              - generic [ref=e76]:
+                - generic [ref=e77]: AHIBBA SUMMIT 7.0
+                - generic [ref=e78]: 28 to 30 December 2026 at YESUQ, Kerala.
+            - link "31 Dec 2026 PRINCIPALS' SUMMIT Principals meet for all principals of YES India institutes on 31 December 2026." [ref=e80] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=e81]:
+                - generic [ref=e82]: "31"
+                - generic [ref=e83]: Dec 2026
+              - generic [ref=e84]:
+                - generic [ref=e85]: PRINCIPALS' SUMMIT
+                - generic [ref=e86]: Principals meet for all principals of YES India institutes on 31 December 2026.
+            - link "29 Nov 2026 ENTRANTS' SUMMIT 2026 Entrace summit for all new entrance of YES India institutes on 29 November 2026." [ref=e88] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=e89]:
+                - generic [ref=e90]: "29"
+                - generic [ref=e91]: Nov 2026
+              - generic [ref=e92]:
+                - generic [ref=e93]: ENTRANTS' SUMMIT 2026
+                - generic [ref=e94]: Entrace summit for all new entrance of YES India institutes on 29 November 2026.
+    - generic [ref=e96]:
+      - generic [ref=e98]:
+        - generic [ref=e103]:
+          - heading "0+" [level=2] [ref=e104]
+          - paragraph [ref=e105]: Students
+        - generic [ref=e112]:
+          - heading "0" [level=2] [ref=e113]
+          - paragraph [ref=e114]: States
+        - generic [ref=e119]:
+          - heading "0" [level=2] [ref=e120]
+          - paragraph [ref=e121]: Institutions
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - heading "Vision" [level=2] [ref=e124]
+          - paragraph [ref=e125]: The foundation's vision is for "A vibrant, excellent and peaceful Society". It aims to "mould a generation respecting human values and traditions with progressive attitude, to the challenges of life so they can contribute a lot to build a developed nation".
+        - generic [ref=e126]:
+          - heading "Mission" [level=2] [ref=e127]
+          - paragraph [ref=e128]: The mission is the "Establishment of educational institutions throughout the nation to achieve the vision". The goal is to bring children "who are ruined and introverted even with grand abilities, to schools and nurture them as a great wealth for the society and country".
+    - generic [ref=e130]:
+      - generic [ref=e131]:
+        - img "founder-img" [ref=e133]
+        - generic [ref=e134]:
+          - paragraph [ref=e135]: Shoukath Naeemi Al Bukhari
+          - paragraph [ref=e136]: Managing Director
+      - generic [ref=e137]:
+        - heading "Founder's message" [level=2] [ref=e138]
+        - generic [ref=e139]:
+          - paragraph [ref=e140]: Mere education is not the solution for contemporary India, nor for the recent world. It solves problems, but only when it is alloyed with human values. Therefore, value-based education is the best development any country can fearlessly invest in. It is also the best service anyone can find everlasting satisfaction in.
+          - paragraph [ref=e141]: Still, villages of our proud India miss it. This is because India is beyond calculations. YES India Foundation stands for value-based education, to bring up the best leaders of the next generation
+          - paragraph [ref=e142]: Inviting you too to join us.
+    - generic [ref=e146]:
+      - heading "Types of YES Institutions" [level=1] [ref=e147]
+      - list [ref=e148]:
+        - listitem [ref=e149]:
+          - generic [ref=e150]: "01"
+          - generic [ref=e151]: Yaseen English Schools
+        - listitem [ref=e152]:
+          - generic [ref=e153]: "02"
+          - generic [ref=e154]: YES India Public Schools
+        - listitem [ref=e155]:
+          - generic [ref=e156]: "03"
+          - generic [ref=e157]: EC YES Pre-life Schools
+        - listitem [ref=e158]:
+          - generic [ref=e159]: "04"
+          - generic [ref=e160]: Yaseen Colleges of Integrated Studies
+        - listitem [ref=e161]:
+          - generic [ref=e162]: "05"
+          - generic [ref=e163]: YES Moral Academies
+        - listitem [ref=e164]:
+          - generic [ref=e165]: "06"
+          - generic [ref=e166]: YES Gardens
+        - listitem [ref=e167]:
+          - generic [ref=e168]: "07"
+          - generic [ref=e169]: Yaseen Schools of Thahfeez-ul-qur'an
+        - listitem [ref=e170]:
+          - generic [ref=e171]: "08"
+          - generic [ref=e172]: YES Orphanages
+    - generic [ref=e174]:
+      - generic [ref=e175]:
+        - generic [ref=e176]:
+          - heading "The Team is Here" [level=2] [ref=e177]
+          - paragraph [ref=e178]: In this nationwide educational network, we function as a single cohesive unit within a structured hierarchy—serving as Directors, Managers, and Educators. These positions exist to ensure the seamless operation of our mission. Internally, we respect our professional roles; externally, we are a family.
+        - paragraph [ref=e180]:
+          - text: Our members, known individually as
+          - strong [ref=e181]: "'Yesian'"
+          - text: and collectively as the
+          - strong [ref=e182]: "'YES Team'"
+          - text: ", are led by our visionary founder,"
+          - strong [ref=e183]: Mr. Shaukath Bukhari
+          - text: . Out of our 875 members, we highlight those who have sacrificed by working away from their home states to provide round-the-clock service.
+      - generic [ref=e184]:
+        - img "YES Team group photo" [ref=e186]
+        - button "Explore Our Team" [ref=e187] [cursor=pointer]
+  - contentinfo [ref=e191]:
+    - generic [ref=e192]:
+      - generic [ref=e193]:
+        - generic [ref=e194]:
+          - link [ref=e195] [cursor=pointer]:
+            - /url: /
+            - img "Logo" [ref=e196]
+          - paragraph [ref=e197]: YES India Makes an excellent India
+        - generic [ref=e198]:
+          - heading "Quick Links" [level=5] [ref=e199]
+          - list [ref=e200]:
+            - listitem [ref=e201]:
+              - link "About Us" [ref=e202] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e203]:
+              - link "Academic" [ref=e204] [cursor=pointer]:
+                - /url: /academic
+            - listitem [ref=e205]:
+              - link "YES GPP" [ref=e206] [cursor=pointer]:
+                - /url: /gpp
+            - listitem [ref=e207]:
+              - link "EC YES" [ref=e208] [cursor=pointer]:
+                - /url: /ec-yes
+            - listitem [ref=e209]:
+              - link "History" [ref=e210] [cursor=pointer]:
+                - /url: /history
+            - listitem [ref=e211]:
+              - link "Events" [ref=e212] [cursor=pointer]:
+                - /url: /events
+            - listitem [ref=e213]:
+              - link "Milestone" [ref=e214] [cursor=pointer]:
+                - /url: /milestone
+            - listitem [ref=e215]:
+              - link "Careers" [ref=e216] [cursor=pointer]:
+                - /url: /careers
+            - listitem [ref=e217]:
+              - link "Alumni" [ref=e218] [cursor=pointer]:
+                - /url: /alumni
+            - listitem [ref=e219]:
+              - link "Gallery" [ref=e220] [cursor=pointer]:
+                - /url: /gallery
+            - listitem [ref=e221]:
+              - link "Feedback" [ref=e222] [cursor=pointer]:
+                - /url: /feedback
+        - generic [ref=e223]:
+          - generic [ref=e224]:
+            - heading "Registered Office" [level=5] [ref=e225]
+            - paragraph [ref=e226]: RKP.V/720-A 12, Hanna Tower, Opp. BUS Stand Ramanatukara, Kozhikode -673633, Kerala
+          - generic [ref=e227]:
+            - heading "Administrative Office" [level=5] [ref=e228]
+            - paragraph [ref=e229]: 5024, Plot no7, Block-B, 4th Floor Netaji Subash Marg, Daryaganj Central Delhi, 110002
+        - generic [ref=e230]:
+          - generic [ref=e231]:
+            - heading "Contact" [level=5] [ref=e232]
+            - link "info@yesindiafoundation.com" [ref=e233] [cursor=pointer]:
+              - /url: mailto:info@yesindiafoundation.com
+            - paragraph [ref=e234]:
+              - link "+91 989 566 2111" [ref=e235] [cursor=pointer]:
+                - /url: tel:+919895662111
+          - generic [ref=e236]:
+            - heading "Get In Touch" [level=5] [ref=e237]
+            - list [ref=e238]:
+              - listitem [ref=e239]:
+                - link "facebook" [ref=e240] [cursor=pointer]:
+                  - /url: https://www.facebook.com/YESINDIAFOUNDATION/
+              - listitem [ref=e243]:
+                - link "instagram" [ref=e244] [cursor=pointer]:
+                  - /url: https://www.instagram.com/yes_india_foundation_/
+              - listitem [ref=e249]:
+                - link "youtube" [ref=e250] [cursor=pointer]:
+                  - /url: https://www.youtube.com/@yesmedia-qv3pb
+              - listitem [ref=e253]:
+                - link "linkedIn" [ref=e254] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/yes-india-foundation/
+      - generic [ref=e258]:
+        - paragraph [ref=e259]: © 2026 Yasin Education Services India Foundation, All rights Reserved.
+        - paragraph [ref=e260]: "CIN: U80904KL2017NPL048772"
+  - alert [ref=e261]

@@ -1,0 +1,327 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.site-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: $z-navbar;
+  height: $navbar-height;
+  display: flex;
+  align-items: center;
+  transition:
+    background-color $duration-base $ease-editorial,
+    box-shadow $duration-base $ease-editorial,
+    height $duration-base $ease-editorial;
+
+  &--transparent {
+    color: $white;
+    background-color: transparent;
+    border-bottom: 1px solid rgba($white, 0.14);
+
+    .site-navbar__brand-sub {
+      color: rgba($white, 0.8);
+    }
+
+    .site-navbar__link {
+      color: rgba($white, 0.9);
+
+      &:hover,
+      &--active {
+        color: $accent;
+      }
+
+      &--active::after {
+        transform: scaleX(1);
+      }
+    }
+
+    .site-navbar__cta {
+      background-color: $accent;
+      border-color: $accent;
+      color: $primary;
+
+      &:hover {
+        background-color: $white;
+        border-color: $white;
+        color: $primary;
+      }
+    }
+  }
+
+  &--solid {
+    height: $navbar-height-scrolled;
+    background-color: $white;
+    box-shadow: $shadow-sm;
+    border-bottom: 1px solid $border;
+    color: $primary;
+
+    .site-navbar__brand-sub {
+      color: $muted;
+    }
+
+    .site-navbar__link {
+      color: $charcoal;
+
+      &:hover,
+      &--active {
+        color: $primary;
+      }
+
+      &--active::after {
+        transform: scaleX(1);
+      }
+    }
+
+    .site-navbar__cta {
+      background-color: $primary;
+      border-color: $primary;
+      color: $white;
+
+      &:hover {
+        background-color: $accent;
+        border-color: $accent;
+        color: $primary;
+      }
+    }
+  }
+
+  &__inner {
+    @include container($container-max);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    height: 100%;
+  }
+
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-width: 0;
+    @include focus-ring($accent);
+  }
+
+  &__logo {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    line-height: 1.15;
+  }
+
+  &__brand-title {
+    font-family: $font-heading;
+    font-size: 0.84rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    @include md {
+      font-size: 0.92rem;
+    }
+  }
+
+  &__brand-sub {
+    font-family: $font-heading;
+    font-size: 0.62rem;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    line-height: 1.2;
+    margin: 0;
+    color: inherit;
+    white-space: nowrap;
+
+    @include md {
+      font-size: 0.66rem;
+    }
+  }
+
+  &__nav {
+    display: none;
+
+    @include lg {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 1.65rem;
+  }
+
+  &__link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.88rem;
+    font-weight: 400;
+    padding-block: 0.35rem;
+    transition: color $duration-fast $ease-standard;
+
+    @include focus-ring($accent);
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background-color: $accent;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform $duration-base $ease-editorial;
+    }
+
+    &:hover::after {
+      transform: scaleX(1);
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  &__cta {
+    display: none;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 40px;
+    padding: 0.55rem 1.25rem;
+    font-size: 0.82rem;
+    font-weight: 400;
+    border: 1px solid transparent;
+    border-radius: $radius-sm;
+    transition:
+      background-color $duration-fast $ease-standard,
+      color $duration-fast $ease-standard,
+      border-color $duration-fast $ease-standard;
+
+    @include focus-ring($accent);
+
+    @include md {
+      display: inline-flex;
+    }
+  }
+
+  &__toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid currentColor;
+    border-radius: $radius-sm;
+    @include focus-ring($accent);
+
+    @include lg {
+      display: none;
+    }
+  }
+}
+
+.mobile-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: $z-drawer;
+  background-color: $primary;
+  color: $white;
+  overflow-y: auto;
+  padding-top: 5.5rem;
+
+  @include lg {
+    display: none;
+  }
+
+  &__inner {
+    @include container($container-max);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: calc(100vh - 5.5rem);
+    padding-block: 2rem 3rem;
+    gap: 2.5rem;
+  }
+
+  &__eyebrow {
+    @include eyebrow-dark;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  &__link {
+    display: flex;
+    align-items: baseline;
+    gap: 1.15rem;
+    padding: 1rem 1.2rem;
+    border-radius: $radius-md;
+    background-color: rgba($white, 0.06);
+    border: 1px solid rgba($white, 0.12);
+    font-family: $font-heading;
+    font-size: 1.3rem;
+    color: $white;
+    transition:
+      background-color $duration-fast $ease-standard,
+      color $duration-fast $ease-standard,
+      border-color $duration-fast $ease-standard;
+
+    &:hover,
+    &--active {
+      background-color: rgba($accent, 0.16);
+      border-color: $accent;
+      color: $accent;
+    }
+  }
+
+  &__index {
+    font-family: $font-body;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    color: $accent;
+  }
+
+  &__footer {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  &__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 48px;
+    padding: 0.9rem 1.5rem;
+    background-color: $accent;
+    color: $primary;
+    font-size: 0.86rem;
+    font-weight: 400;
+    border-radius: $radius-sm;
+  }
+
+  &__motto {
+    font-family: $font-heading;
+    font-size: 0.9rem;
+    color: rgba($white, 0.78);
+  }
+}

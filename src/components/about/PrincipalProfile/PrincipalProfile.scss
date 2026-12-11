@@ -1,0 +1,85 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+// Reference-style Signature Gold Banner for Principal's Address on About Page
+.about-principal {
+  @include section-padding();
+  background-color: $white;
+
+  &__container {
+    @include container($container-max);
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    align-items: center;
+    padding: clamp(2rem, 4vw, 3.25rem);
+    border-radius: $radius-xl;
+    background-color: $accent;
+    color: $primary;
+
+    @include lg {
+      grid-template-columns: 260px 1fr;
+    }
+  }
+
+  &__portrait {
+    width: 100%;
+    max-width: 240px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  &__meta {
+    margin-top: 1rem;
+  }
+
+  &__name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: $primary;
+    margin-bottom: 0.2rem;
+  }
+
+  &__role {
+    font-size: 0.82rem;
+    color: rgba($primary, 0.86);
+    margin-bottom: 0.15rem;
+  }
+
+  &__qual {
+    font-size: 0.78rem;
+    color: rgba($primary, 0.76);
+  }
+
+  &__eyebrow {
+    display: inline-block;
+    font-size: 0.74rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba($primary, 0.8);
+    margin-bottom: 0.65rem;
+  }
+
+  &__heading {
+    font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+    color: $primary;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.15rem;
+  }
+
+  &__paragraphs {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+
+    p {
+      font-size: 0.96rem;
+      line-height: 1.72;
+      color: rgba($primary, 0.92);
+      max-width: 66ch;
+    }
+  }
+}

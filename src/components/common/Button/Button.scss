@@ -1,0 +1,122 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.ui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  font-family: $font-body;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  border-radius: $radius-sm;
+  border: 1.5px solid transparent;
+  transition:
+    background-color $duration-fast $ease-standard,
+    color $duration-fast $ease-standard,
+    border-color $duration-fast $ease-standard,
+    transform $duration-fast $ease-spring,
+    box-shadow $duration-fast $ease-standard;
+  white-space: nowrap;
+  cursor: pointer;
+
+  @include focus-ring($accent);
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+
+  &--sm {
+    font-size: 0.82rem;
+    padding: 0.55rem 1.15rem;
+  }
+
+  &--md {
+    font-size: 0.86rem;
+    padding: 0.72rem 1.5rem;
+  }
+
+  &--lg {
+    font-size: 0.9rem;
+    padding: 0.85rem 1.85rem;
+  }
+
+  &__arrow {
+    transition: transform $duration-base $ease-spring;
+    flex-shrink: 0;
+  }
+
+  &:hover &__arrow {
+    transform: translateX(4px);
+  }
+
+  &--primary {
+    background-color: $primary;
+    color: $white;
+    border-color: $primary;
+
+    &:hover {
+      background-color: $accent;
+      border-color: $accent;
+      color: $primary;
+    }
+  }
+
+  &--secondary {
+    background-color: $accent;
+    color: $primary;
+    border-color: $accent;
+
+    &:hover {
+      background-color: $white;
+      border-color: $white;
+      color: $primary;
+    }
+  }
+
+  &--outline {
+    background-color: transparent;
+    color: $primary;
+    border-color: rgba($primary, 0.35);
+
+    &:hover {
+      background-color: $primary;
+      color: $white;
+      border-color: $primary;
+    }
+  }
+
+  &--outline-light {
+    background-color: rgba($white, 0.08);
+    color: $white;
+    border-color: rgba($white, 0.45);
+
+    &:hover {
+      background-color: $white;
+      color: $primary;
+      border-color: $white;
+    }
+  }
+
+  &--ghost {
+    background-color: transparent;
+    color: $primary;
+    padding-inline: 0.25rem;
+    border: none;
+
+    &:hover {
+      color: $accent;
+    }
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+}

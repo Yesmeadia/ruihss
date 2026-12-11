@@ -1,0 +1,98 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.campus-sports {
+  @include section-padding();
+  background-color: $white;
+
+  &__container {
+    @include container($container-max);
+  }
+
+  &__split {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    align-items: center;
+    padding-bottom: clamp(2.5rem, 4.5vw, 3.75rem);
+    border-bottom: 1px solid $border;
+
+    @include lg {
+      grid-template-columns: 0.88fr 1.12fr;
+    }
+  }
+
+  &__eyebrow {
+    @include eyebrow($accent);
+    margin-bottom: 0.65rem;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  &__lead {
+    font-size: 1.15rem;
+    color: $primary;
+    line-height: 1.55;
+  }
+
+  &__body {
+    font-size: 0.95rem;
+    line-height: 1.72;
+    color: $muted;
+  }
+
+  &__activities {
+    padding-top: clamp(2.5rem, 4.5vw, 3.75rem);
+  }
+
+  &__activities-header {
+    margin-bottom: 2rem;
+  }
+
+  &__activities-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+
+    @include md {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  &__activity-card {
+    @include modern-card($radius-lg);
+    border-left: 3.5px solid $accent;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+
+    h4 {
+      font-size: 1.15rem;
+      color: $primary;
+    }
+
+    p {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: $muted;
+    }
+  }
+
+  &__activity-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: $radius-sm;
+    background-color: rgba($accent, 0.2);
+    color: $primary;
+    font-size: 0.82rem;
+    margin-bottom: 0.35rem;
+  }
+}

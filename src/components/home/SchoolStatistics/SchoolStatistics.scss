@@ -1,0 +1,63 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.home-stats {
+  @include section-padding(true);
+  background-color: $primary;
+  color: $white;
+
+  &__container {
+    @include container($container-max);
+  }
+
+  &__strip {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 1.25rem;
+
+    @include lg {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0;
+    }
+  }
+
+  &__cell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+
+    @include lg {
+      padding-inline: 2rem;
+      border-left: 1px solid $border-dark;
+
+      &:first-child {
+        padding-left: 0;
+        border-left: none;
+      }
+
+      &:last-child {
+        padding-right: 0;
+      }
+    }
+  }
+
+  &__value {
+    font-size: clamp(2rem, 3.4vw, 3rem);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.03em;
+    color: $accent;
+    line-height: 1.05;
+  }
+
+  &__label {
+    font-size: 0.95rem;
+    color: $white;
+    margin-top: 0.15rem;
+  }
+
+  &__note {
+    font-size: 0.82rem;
+    color: rgba($white, 0.72);
+    line-height: 1.5;
+  }
+}

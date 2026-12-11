@@ -1,0 +1,54 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.breadcrumb {
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  &__item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  &__link {
+    transition: color $duration-fast $ease-standard;
+    @include focus-ring($accent);
+  }
+
+  &__separator {
+    opacity: 0.55;
+  }
+
+  &--dark {
+    color: rgba($secondary, 0.72);
+
+    .breadcrumb__link:hover {
+      color: $accent;
+    }
+
+    .breadcrumb__current {
+      color: $accent;
+    }
+  }
+
+  &--light {
+    color: $muted;
+
+    .breadcrumb__link:hover {
+      color: $primary;
+    }
+
+    .breadcrumb__current {
+      color: $primary-dark;
+      font-weight: 400;
+    }
+  }
+}

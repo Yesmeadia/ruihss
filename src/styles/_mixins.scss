@@ -1,0 +1,131 @@
+@use "./variables" as *;
+
+// Mobile-first Breakpoint Mixins
+@mixin sm {
+  @media (min-width: $bp-sm) {
+    @content;
+  }
+}
+
+@mixin md {
+  @media (min-width: $bp-md) {
+    @content;
+  }
+}
+
+@mixin lg {
+  @media (min-width: $bp-lg) {
+    @content;
+  }
+}
+
+@mixin xl {
+  @media (min-width: $bp-xl) {
+    @content;
+  }
+}
+
+@mixin xxl {
+  @media (min-width: $bp-2xl) {
+    @content;
+  }
+}
+
+// Fluid Container
+@mixin container($max: $container-max) {
+  width: 100%;
+  max-width: $max;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 3vw, 2rem);
+
+  @include lg {
+    padding-inline: clamp(2rem, 4vw, 3rem);
+  }
+}
+
+// Section Vertical Rhythm
+@mixin section-padding($compact: false) {
+  @if $compact {
+    padding-block: clamp(2.25rem, 4vw, 3.5rem);
+  } @else {
+    padding-block: clamp(3rem, 5vw, 4.75rem);
+  }
+}
+
+// Clean Section Label (No Pill / No Dot)
+@mixin eyebrow($color: $accent) {
+  display: inline-block;
+  width: fit-content;
+  font-family: $font-body;
+  font-size: 0.76rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: $color;
+}
+
+@mixin eyebrow-dark {
+  @include eyebrow($accent);
+}
+
+// Reference-Aligned Clean Elevated Card (Gold left-accent option via modifier)
+@mixin modern-card($radius: $radius-lg) {
+  position: relative;
+  background-color: $white;
+  border: 1px solid $border;
+  border-radius: $radius;
+  box-shadow: $shadow-sm;
+  transition:
+    transform $duration-base $ease-editorial,
+    box-shadow $duration-base $ease-editorial,
+    border-color $duration-base $ease-editorial;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-md;
+    border-color: rgba($accent, 0.7);
+  }
+}
+
+// Accessible Focus Ring
+@mixin focus-ring($color: $accent) {
+  &:focus-visible {
+    outline: 2px solid $color;
+    outline-offset: 3px;
+  }
+}
+
+// Subtle Image Hover Zoom
+@mixin image-hover-zoom {
+  overflow: hidden;
+
+  img {
+    transition: transform $duration-slow $ease-editorial;
+    will-change: transform;
+  }
+
+  &:hover img {
+    transform: scale(1.045);
+  }
+}
+
+// Line Clamp
+@mixin line-clamp($lines: 3) {
+  display: -webkit-box;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+// Visually Hidden (Screen Readers)
+@mixin sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

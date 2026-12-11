@@ -1,0 +1,78 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+
+.about-vision {
+  @include section-padding();
+  background-color: $primary;
+  color: $white;
+
+  &__container {
+    @include container($container-max);
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    @include lg {
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+  }
+
+  &__panel {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    padding: clamp(1.75rem, 3.5vw, 2.75rem);
+    border-radius: $radius-xl;
+    background-color: rgba($white, 0.06);
+    border: 1px solid rgba($white, 0.14);
+  }
+
+  &__eyebrow {
+    @include eyebrow-dark;
+  }
+
+  &__title {
+    color: $white;
+    font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+    letter-spacing: -0.02em;
+    line-height: 1.16;
+  }
+
+  &__text {
+    color: rgba($white, 0.84);
+    font-size: 0.95rem;
+    line-height: 1.72;
+    max-width: 54ch;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 0.25rem;
+
+    li {
+      display: grid;
+      grid-template-columns: 32px 1fr;
+      gap: 0.75rem;
+      align-items: start;
+      padding: 0.75rem 1rem;
+      border-radius: $radius-md;
+      background-color: rgba($white, 0.05);
+      border: 1px solid rgba($white, 0.1);
+      color: rgba($white, 0.88);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+  }
+
+  &__bullet {
+    font-size: 0.78rem;
+    color: $accent;
+    padding-top: 2px;
+  }
+}
