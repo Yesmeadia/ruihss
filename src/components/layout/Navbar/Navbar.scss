@@ -92,16 +92,26 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1.5rem;
+    gap: 0.75rem;
     height: 100%;
+
+    @include md {
+      gap: 1.5rem;
+    }
   }
 
   &__brand {
     display: inline-flex;
     align-items: center;
-    gap: 0.75rem;
+    gap: 0.55rem;
     min-width: 0;
+    flex: 1 1 auto;
     @include focus-ring($accent);
+
+    @include md {
+      gap: 0.75rem;
+      flex: 0 1 auto;
+    }
   }
 
   &__logo {
@@ -116,34 +126,41 @@
     flex-direction: column;
     gap: 2px;
     line-height: 1.15;
+    min-width: 0;
   }
 
   &__brand-title {
     font-family: $font-heading;
-    font-size: 0.84rem;
+    font-size: clamp(0.68rem, 3vw, 0.84rem);
     font-weight: 700;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 
     @include md {
       font-size: 0.92rem;
+      letter-spacing: 0.08em;
     }
   }
 
   &__brand-sub {
     font-family: $font-heading;
-    font-size: 0.62rem;
+    font-size: clamp(0.52rem, 2.1vw, 0.62rem);
     font-weight: 400;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     line-height: 1.2;
     margin: 0;
     color: inherit;
     white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 
     @include md {
       font-size: 0.66rem;
+      letter-spacing: 0.14em;
     }
   }
 
@@ -223,11 +240,26 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 44px;
-    height: 44px;
-    border: 1px solid currentColor;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba($white, 0.32);
     border-radius: $radius-sm;
+    color: inherit;
+    transition:
+      background-color $duration-fast $ease-standard,
+      border-color $duration-fast $ease-standard;
     @include focus-ring($accent);
+
+    .site-navbar--solid & {
+      border-color: $border-strong;
+      color: $primary;
+    }
+
+    &:hover {
+      border-color: $accent;
+      color: $accent;
+    }
 
     @include lg {
       display: none;
@@ -235,49 +267,104 @@
   }
 }
 
-.mobile-drawer {
+.mobile-drawer-backdrop {
   position: fixed;
   inset: 0;
+  z-index: $z-drawer - 1;
+  background-color: rgba($primary, 0.56);
+  backdrop-filter: blur(4px);
+
+  @include lg {
+    display: none;
+  }
+}
+
+.mobile-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(86vw, 340px);
   z-index: $z-drawer;
   background-color: $primary;
   color: $white;
-  overflow-y: auto;
-  padding-top: 5.5rem;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid $border-dark;
+  box-shadow: $shadow-lg;
 
   @include lg {
     display: none;
   }
 
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid $border-dark;
+    flex-shrink: 0;
+  }
+
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: $font-heading;
+    font-size: 0.84rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: $white;
+  }
+
+  &__close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: $radius-sm;
+    border: 1px solid $border-dark;
+    color: $white;
+    transition:
+      border-color $duration-fast $ease-standard,
+      color $duration-fast $ease-standard;
+    @include focus-ring($accent);
+
+    &:hover {
+      border-color: $accent;
+      color: $accent;
+    }
+  }
+
   &__inner {
-    @include container($container-max);
+    flex: 1;
+    overflow-y: auto;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: calc(100vh - 5.5rem);
-    padding-block: 2rem 3rem;
-    gap: 2.5rem;
-  }
-
-  &__eyebrow {
-    @include eyebrow-dark;
+    padding: 1.25rem;
+    gap: 2rem;
   }
 
   &__list {
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 0.45rem;
   }
 
   &__link {
     display: flex;
-    align-items: baseline;
-    gap: 1.15rem;
-    padding: 1rem 1.2rem;
-    border-radius: $radius-md;
-    background-color: rgba($white, 0.06);
-    border: 1px solid rgba($white, 0.12);
+    align-items: center;
+    gap: 0.9rem;
+    min-height: 46px;
+    padding: 0.75rem 1rem;
+    border-radius: $radius-sm;
+    background-color: rgba($white, 0.05);
+    border: 1px solid rgba($white, 0.1);
     font-family: $font-heading;
-    font-size: 1.3rem;
+    font-size: 1rem;
     color: $white;
     transition:
       background-color $duration-fast $ease-standard,
@@ -294,7 +381,7 @@
 
   &__index {
     font-family: $font-body;
-    font-size: 0.78rem;
+    font-size: 0.72rem;
     letter-spacing: 0.12em;
     color: $accent;
   }
@@ -302,26 +389,45 @@
   &__footer {
     display: flex;
     flex-direction: column;
-    gap: 1.25rem;
+    gap: 0.75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid $border-dark;
   }
 
   &__cta {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.6rem;
-    min-height: 48px;
-    padding: 0.9rem 1.5rem;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.75rem 1.25rem;
     background-color: $accent;
     color: $primary;
-    font-size: 0.86rem;
+    border: 1px solid $accent;
+    font-size: 0.84rem;
     font-weight: 400;
     border-radius: $radius-sm;
+    transition:
+      background-color $duration-fast $ease-standard,
+      color $duration-fast $ease-standard;
+
+    &--outline {
+      background-color: transparent;
+      color: $white;
+      border-color: rgba($white, 0.35);
+
+      &:hover {
+        background-color: rgba($white, 0.1);
+        border-color: $white;
+      }
+    }
   }
 
   &__motto {
     font-family: $font-heading;
-    font-size: 0.9rem;
-    color: rgba($white, 0.78);
+    font-size: 0.78rem;
+    line-height: 1.5;
+    color: rgba($white, 0.68);
+    margin-top: 0.25rem;
   }
 }

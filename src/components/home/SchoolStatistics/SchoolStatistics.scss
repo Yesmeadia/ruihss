@@ -13,7 +13,11 @@
   &__strip {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.75rem 1.25rem;
+    gap: 1.35rem 1rem;
+
+    @include md {
+      gap: 1.75rem 1.5rem;
+    }
 
     @include lg {
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -24,10 +28,17 @@
   &__cell {
     display: flex;
     flex-direction: column;
-    gap: 0.35rem;
+    gap: 0.3rem;
+    padding: 0.9rem;
+    border-radius: $radius-md;
+    background-color: rgba($white, 0.05);
+    border: 1px solid $border-dark;
 
     @include lg {
-      padding-inline: 2rem;
+      padding: 0 2rem;
+      border-radius: 0;
+      background-color: transparent;
+      border: none;
       border-left: 1px solid $border-dark;
 
       &:first-child {

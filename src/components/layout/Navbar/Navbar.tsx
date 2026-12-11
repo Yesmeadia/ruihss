@@ -50,7 +50,7 @@ export function Navbar() {
     };
   }, [mobileOpen]);
 
-  const isSolid = scrolled || hasLightTop || mobileOpen;
+  const isSolid = scrolled || hasLightTop;
 
   const isRouteActive = (href: string) => {
     if (href === "/") return pathname === "/";
@@ -77,7 +77,7 @@ export function Navbar() {
                 alt=""
                 width={44}
                 height={44}
-                style={{ width: "auto", height: "38px" }}
+                style={{ width: "auto", height: "36px" }}
                 priority
               />
             </span>
@@ -128,9 +128,9 @@ export function Navbar() {
               onClick={() => setOpenPath((prev) => (prev === pathname ? null : pathname))}
             >
               {mobileOpen ? (
-                <X size={24} aria-hidden="true" />
+                <X size={22} aria-hidden="true" />
               ) : (
-                <Menu size={24} aria-hidden="true" />
+                <Menu size={22} aria-hidden="true" />
               )}
             </button>
           </div>
@@ -139,72 +139,101 @@ export function Navbar() {
 
       <AnimatePresence>
         {mobileOpen && (
-          <motion.div
-            id="mobile-navigation-drawer"
-            className="mobile-drawer"
-            role="dialog"
-            aria-modal="true"
-            aria-label="Mobile Navigation"
-            initial={{ opacity: 0, y: -16 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -16 }}
-            transition={{ duration: 0.35, ease: EDITORIAL_EASE }}
-          >
-            <div className="mobile-drawer__inner">
-              <nav aria-label="Mobile Primary Navigation">
-                <ul className="mobile-drawer__list">
-                  {primaryNavigation.map((item, idx) => {
-                    const active = isRouteActive(item.href);
-                    return (
-                      <motion.li
-                        key={item.href}
-                        initial={{ opacity: 0, x: -16 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{
-                          delay: 0.06 * idx,
-                          duration: 0.4,
-                          ease: EDITORIAL_EASE,
-                        }}
-                      >
-                        <Link
-                          href={item.href}
-                          className={cn(
-                            "mobile-drawer__link",
-                            active && "mobile-drawer__link--active"
-                          )}
-                          onClick={() => setOpenPath(null)}
-                        >
-                          <span className="mobile-drawer__index">
-                            0{idx + 1}
-                          </span>
-                          <span>{item.label}</span>
-                        </Link>
-                      </motion.li>
-                    );
-                  })}
-                </ul>
-              </nav>
+          <>
+            <motion.div
+              className="mobile-drawer-backdrop"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.25 }}
+              onClick={() => setOpenPath(null)}
+              aria-hidden="true"
+            />
 
-              <div className="mobile-drawer__footer">
-                <a
-                  href={schoolInfo.parentPortalUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mobile-drawer__cta"
-                >
-                  <span>Parent / Staff Login</span>
-                </a>
+            <motion.aside
+              id="mobile-navigation-drawer"
+              className="mobile-drawer"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Mobile Navigation"
+              initial={{ x: "100%" }}
+              animate={{ x: 0 }}
+              exit={{ x: "100%" }}
+              transition={{ duration: 0.32, ease: EDITORIAL_EASE }}
+            >
+              <div className="mobile-drawer__header">
                 <Link
-                  href="/contact#contact-form"
-                  className="mobile-drawer__cta"
+                  href="/"
+                  className="mobile-drawer__brand"
                   onClick={() => setOpenPath(null)}
                 >
-                  <span>Admission Enquiry</span>
+                  <Image
+                    src="/logo/logo.svg"
+                    alt=""
+                    width={32}
+                    height={32}
+                    style={{ width: "auto", height: "30px" }}
+                  />
+                  <span>{schoolInfo.abbreviation}</span>
                 </Link>
-                <p className="mobile-drawer__motto">{schoolInfo.motto}</p>
+
+                <button
+                  type="button"
+                  className="mobile-drawer__close"
+                  aria-label="Close navigation menu"
+                  onClick={() => setOpenPath(null)}
+                >
+                  <X size={20} aria-hidden="true" />
+                </button>
               </div>
-            </div>
-          </motion.div>
+
+              <div className="mobile-drawer__inner">
+                <nav aria-label="Mobile Primary Navigation">
+                  <ul className="mobile-drawer__list">
+                    {primaryNavigation.map((item, idx) => {
+                      const active = isRouteActive(item.href);
+                      return (
+                        <li key={item.href}>
+                          <Link
+                            href={item.href}
+                            className={cn(
+                              "mobile-drawer__link",
+                              active && "mobile-drawer__link--active"
+                            )}
+                            onClick={() => setOpenPath(null)}
+                          >
+                            <span className="mobile-drawer__index">
+                              0{idx + 1}
+                            </span>
+                            <span>{item.label}</span>
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </nav>
+
+                <div className="mobile-drawer__footer">
+                  <Link
+                    href="/contact#contact-form"
+                    className="mobile-drawer__cta"
+                    onClick={() => setOpenPath(null)}
+                  >
+                    <span>Admission Enquiry</span>
+                  </Link>
+                  <a
+                    href={schoolInfo.parentPortalUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mobile-drawer__cta mobile-drawer__cta--outline"
+                  >
+                    <span>Parent / Staff Login</span>
+                  </a>
+                  <p className="mobile-drawer__motto">{schoolInfo.motto}</p>
+                </div>
+              </div>
+            </motion.aside>
+          </>
         )}
       </AnimatePresence>
     </>

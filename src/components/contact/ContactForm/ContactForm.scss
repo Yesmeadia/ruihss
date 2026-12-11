@@ -113,11 +113,15 @@
       background-color: $secondary-alt;
       border: 1px solid $border;
       border-radius: $radius-sm;
-      font-size: 0.94rem;
+      font-size: 16px;
       color: $charcoal;
       transition:
         border-color $duration-fast $ease-standard,
         background-color $duration-fast $ease-standard;
+
+      @include md {
+        font-size: 0.94rem;
+      }
 
       &::placeholder {
         color: rgba($muted, 0.78);
@@ -163,17 +167,22 @@
     align-items: center;
     justify-content: center;
     gap: 0.6rem;
+    width: 100%;
     min-height: 46px;
     padding: 0.85rem 1.85rem;
+
+    @include sm {
+      width: auto;
+    }
+
     background-color: $primary;
     color: $white;
     font-size: 0.86rem;
     border: 1px solid $primary;
     border-radius: $radius-sm;
-    transition:
-      background-color $duration-fast $ease-standard,
-      color $duration-fast $ease-standard,
-      border-color $duration-fast $ease-standard;
+    transition: background-color $duration-fast $ease-standard,
+    color $duration-fast $ease-standard,
+    border-color $duration-fast $ease-standard;
     @include focus-ring($accent);
 
     &:hover:not(:disabled) {

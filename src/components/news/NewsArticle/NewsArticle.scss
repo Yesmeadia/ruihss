@@ -3,7 +3,11 @@
 
 .news-article {
   background-color: $white;
-  padding-top: calc(#{$navbar-height} + 3.5rem);
+  padding-top: calc(#{$navbar-height} + 1.75rem);
+
+  @include md {
+    padding-top: calc(#{$navbar-height} + 3.25rem);
+  }
 
   &__container {
     @include container($container-max);

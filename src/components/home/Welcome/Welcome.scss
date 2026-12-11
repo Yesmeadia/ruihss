@@ -54,9 +54,23 @@
 
   &__actions {
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.85rem;
+    flex-direction: column;
+    gap: 0.75rem;
     margin-top: 0.4rem;
+
+    @include sm {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .ui-button {
+      width: 100%;
+
+      @include sm {
+        width: auto;
+      }
+    }
   }
 
   &__visual {

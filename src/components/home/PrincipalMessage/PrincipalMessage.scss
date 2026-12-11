@@ -22,8 +22,12 @@
 
   &__media {
     width: 100%;
-    max-width: 300px;
+    max-width: 220px;
     margin-inline: auto;
+
+    @include sm {
+      max-width: 260px;
+    }
 
     @include lg {
       max-width: 310px;

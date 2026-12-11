@@ -160,18 +160,27 @@
   }
 
   &__stage {
+    position: relative;
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: 0.5rem;
+
+    @include md {
+      gap: 1rem;
+    }
   }
 
   &__frame {
     position: relative;
     width: 100%;
-    height: min(68vh, 640px);
+    height: min(60vh, 540px);
     border-radius: $radius-sm;
     overflow: hidden;
     cursor: grab;
+
+    @include md {
+      height: min(68vh, 640px);
+    }
 
     &:active {
       cursor: grabbing;
@@ -183,16 +192,37 @@
   }
 
   &__nav {
-    width: 44px;
-    height: 44px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 38px;
+    height: 38px;
     flex-shrink: 0;
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    background-color: rgba($primary, 0.82);
     color: $white;
     border: 1px solid $border-dark;
     border-radius: $radius-sm;
     @include focus-ring($accent);
+
+    &:first-of-type {
+      left: 0.5rem;
+    }
+
+    &:last-of-type {
+      right: 0.5rem;
+    }
+
+    @include md {
+      position: static;
+      transform: none;
+      width: 44px;
+      height: 44px;
+      background-color: transparent;
+    }
 
     &:hover {
       border-color: $accent;

@@ -18,8 +18,13 @@
     border-color $duration-fast $ease-standard,
     transform $duration-fast $ease-spring,
     box-shadow $duration-fast $ease-standard;
-  white-space: nowrap;
+  white-space: normal;
+  text-align: center;
   cursor: pointer;
+
+  @include sm {
+    white-space: nowrap;
+  }
 
   @include focus-ring($accent);
 
